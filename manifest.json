@@ -1,11 +1,11 @@
 {
-    "name": "seamanship_app",
-    "short_name": "seamanship_app",
+    "name": "Seamanship",
+    "short_name": "Seamanship",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#0B3D91",
+    "theme_color": "#0B3D91",
+    "description": "Sea Cadet seamanship: knots, splices, terms, parts of a ship, rigging and knowledge checks.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
