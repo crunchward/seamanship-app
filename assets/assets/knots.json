@@ -1,0 +1,1850 @@
+[
+ {
+  "name": "Components of a Knot",
+  "level": 1,
+  "type": "Basics",
+  "use": "All knots are made up of a combination of these five parts. Learn them first.",
+  "steps": [
+   {
+    "text": "Bight: a loop made by doubling the rope back on itself, without crossing over. To make a bight is to form a loop.",
+    "image": "assets/images/knots/component_bight.webp"
+   },
+   {
+    "text": "Twist: a loop where the rope crosses over itself.",
+    "image": "assets/images/knots/component_twist.webp"
+   },
+   {
+    "text": "Overhand: make a twist and pass the end through it, so it looks like a pretzel. It is the simplest knot and the start of many others.",
+    "image": "assets/images/knots/component_overhand.webp"
+   },
+   {
+    "text": "Round turn: take the rope right round an object, so it passes round it completely and two parts lie across the front.",
+    "image": "assets/images/knots/component_round_turn.webp"
+   },
+   {
+    "text": "Half hitch: take the rope round an object, then pass the end in front of the standing part, round the back and through under itself.",
+    "image": "assets/images/knots/component_half_hitch.webp"
+   }
+  ]
+ },
+ {
+  "name": "Figure of Eight",
+  "level": 1,
+  "type": "Knot",
+  "use": "A stopper knot to stop a rope unreeving through a block or eye. Can also stop the end of a rope fraying until it is whipped or spliced.",
+  "steps": [
+   {
+    "text": "Take the working end over the standing part to form a loop.",
+    "image": "assets/images/knots/figure_of_eight_1.webp"
+   },
+   {
+    "text": "Pass the working end round behind the standing part.",
+    "image": "assets/images/knots/figure_of_eight_2.webp"
+   },
+   {
+    "text": "Bring the working end down through the loop from the front.",
+    "image": "assets/images/knots/figure_of_eight_3.webp"
+   },
+   {
+    "text": "Pull both ends to tighten. It should look like the number 8.",
+    "image": "assets/images/knots/figure_of_eight_4.webp",
+    "model": "assets/models/knot3d_figure_of_eight.glb"
+   }
+  ]
+ },
+ {
+  "name": "Reef Knot",
+  "level": 1,
+  "type": "Knot",
+  "use": "Joining two ropes of EQUAL thickness. Originally used when reefing sails because it lies flat. Americans call it a square knot.",
+  "steps": [
+   {
+    "text": "Take the left end over the right end and tuck it under (an overhand knot).",
+    "image": "assets/images/knots/reef_knot_1.webp"
+   },
+   {
+    "text": "Take the right end over the left end and tuck it under.",
+    "image": "assets/images/knots/reef_knot_2.webp"
+   },
+   {
+    "text": "Pull evenly on both sides. The two loops should lie flat and neatly together.",
+    "image": "assets/images/knots/reef_knot_3.webp"
+   },
+   {
+    "text": "To release it, push the two ends inwards towards the knot.",
+    "image": "assets/images/knots/reef_knot_4.webp",
+    "model": "assets/models/knot3d_reef_knot.glb"
+   }
+  ]
+ },
+ {
+  "name": "Round Turn and Two Half Hitches",
+  "level": 1,
+  "type": "Hitch",
+  "use": "Securing a rope to a ring, post, spar or eye, including when it will be under load, e.g. securing a boat to a mooring buoy.",
+  "steps": [
+   {
+    "text": "Pass the working end round the ring or post twice to make a round turn.",
+    "image": "assets/images/knots/round_turn_and_two_half_hitches_1.webp"
+   },
+   {
+    "text": "Take the working end round the standing part and tuck it through to make the first half hitch.",
+    "image": "assets/images/knots/round_turn_and_two_half_hitches_2.webp"
+   },
+   {
+    "text": "Make a second half hitch in the same direction as the first.",
+    "image": "assets/images/knots/round_turn_and_two_half_hitches_3.webp"
+   },
+   {
+    "text": "Slide the hitches up snug against the round turn.",
+    "image": "assets/images/knots/round_turn_and_two_half_hitches_4.webp",
+    "model": "assets/models/knot3d_round_turn_and_two_half_hitches.glb"
+   }
+  ]
+ },
+ {
+  "name": "Clove Hitch",
+  "level": 1,
+  "type": "Hitch",
+  "use": "Quickly securing a rope to a rail, post or spar, e.g. hanging fenders. Also used to finish lashings.",
+  "steps": [
+   {
+    "text": "Pass the working end over the rail and round it.",
+    "image": "assets/images/knots/clove_hitch_1.webp"
+   },
+   {
+    "text": "Bring it up across the front, over the standing part, and go round the rail a second time.",
+    "image": "assets/images/knots/clove_hitch_2.webp"
+   },
+   {
+    "text": "Tuck the working end up under the crossing you just made.",
+    "image": "assets/images/knots/clove_hitch_3.webp"
+   },
+   {
+    "text": "Pull both ends to tighten.",
+    "image": "assets/images/knots/clove_hitch_4.webp",
+    "model": "assets/models/knot3d_clove_hitch.glb"
+   }
+  ]
+ },
+ {
+  "name": "Bowline",
+  "level": 1,
+  "type": "Knot",
+  "use": "Making a fixed loop at the end of a rope that will not slip or jam. Used to bend a heaving line to the eye of a hawser.",
+  "steps": [
+   {
+    "text": "Make a small loop in the standing part, with the side leading to the working end on top.",
+    "image": "assets/images/knots/bowline_1.webp"
+   },
+   {
+    "text": "Pass the working end up through the small loop from underneath.",
+    "image": "assets/images/knots/bowline_2.webp"
+   },
+   {
+    "text": "Take the working end round behind the standing part.",
+    "image": "assets/images/knots/bowline_3.webp"
+   },
+   {
+    "text": "Bring the working end back down through the small loop.",
+    "image": "assets/images/knots/bowline_4.webp"
+   },
+   {
+    "text": "Hold the working end against the side of the big loop and pull the standing part to tighten.",
+    "image": "assets/images/knots/bowline_5.webp",
+    "model": "assets/models/knot3d_bowline.glb"
+   }
+  ]
+ },
+ {
+  "name": "Sheet Bend",
+  "level": 1,
+  "type": "Bend",
+  "use": "Joining two ropes, including ropes of UNEQUAL thickness.",
+  "steps": [
+   {
+    "text": "Make a bight (U shape) in the end of the thicker rope.",
+    "image": "assets/images/knots/sheet_bend_1.webp"
+   },
+   {
+    "text": "Pass the end of the thinner rope up through the bight from underneath.",
+    "image": "assets/images/knots/sheet_bend_2.webp"
+   },
+   {
+    "text": "Take the thinner end round behind both parts of the bight.",
+    "image": "assets/images/knots/sheet_bend_3.webp"
+   },
+   {
+    "text": "Tuck the thinner end under itself, but not through the bight.",
+    "image": "assets/images/knots/sheet_bend_4.webp"
+   },
+   {
+    "text": "Pull on the standing parts to tighten.",
+    "image": "assets/images/knots/sheet_bend_5.webp",
+    "model": "assets/models/knot3d_sheet_bend.glb"
+   }
+  ]
+ },
+ {
+  "name": "Double Sheet Bend",
+  "level": 1,
+  "type": "Bend",
+  "use": "A more secure version of the sheet bend, for ropes of very different sizes or when the ropes are wet.",
+  "steps": [
+   {
+    "text": "Start as a sheet bend: make a bight in the thicker rope and pass the thinner end up through it from underneath.",
+    "image": "assets/images/knots/double_sheet_bend_1.webp"
+   },
+   {
+    "text": "Take the thinner end round behind both parts of the bight.",
+    "image": "assets/images/knots/double_sheet_bend_2.webp"
+   },
+   {
+    "text": "Bring it up the front and tuck it under itself (under the thin rope where it crosses the bight).",
+    "image": "assets/images/knots/double_sheet_bend_3.webp"
+   },
+   {
+    "text": "Take it round behind the bight a SECOND time, beside the first turn, and tuck it under itself again.",
+    "image": "assets/images/knots/double_sheet_bend_4.webp"
+   },
+   {
+    "text": "Pull on the standing parts to tighten.",
+    "image": "assets/images/knots/double_sheet_bend_5.webp",
+    "model": "assets/models/knot3d_double_sheet_bend.glb"
+   }
+  ]
+ },
+ {
+  "name": "Fisherman's Bend",
+  "level": 1,
+  "type": "Bend",
+  "use": "Securing a rope to a boat's anchor or a ring (also called the anchor bend).",
+  "steps": [
+   {
+    "text": "Take two round turns through the ring, leaving them slightly loose.",
+    "image": "assets/images/knots/fishermans_bend_1.webp"
+   },
+   {
+    "text": "Pass the working end round the standing part and tuck it under BOTH round turns.",
+    "image": "assets/images/knots/fishermans_bend_2.webp"
+   },
+   {
+    "text": "Take a half hitch round the standing part.",
+    "image": "assets/images/knots/fishermans_bend_3.webp"
+   },
+   {
+    "text": "Pull tight. For extra security, stop (lash) the end to the standing part.",
+    "image": "assets/images/knots/fishermans_bend_4.webp",
+    "model": "assets/models/knot3d_fishermans_bend.glb"
+   }
+  ]
+ },
+ {
+  "name": "Rolling Hitch",
+  "level": 1,
+  "type": "Hitch",
+  "use": "Securing a rope to a spar or another rope when the pull will be ALONG it, e.g. taking the strain off a rope. Can be tied left- or right-handed depending on the direction of pull.",
+  "steps": [
+   {
+    "text": "Pass the working end round the spar and across the standing part, on the side the pull will come from.",
+    "image": "assets/images/knots/rolling_hitch_1.webp"
+   },
+   {
+    "text": "Take a second turn round the spar, riding over the first, still on the side of the pull.",
+    "image": "assets/images/knots/rolling_hitch_2.webp"
+   },
+   {
+    "text": "Bring the end across to the other side of the standing part and take it round the spar once more.",
+    "image": "assets/images/knots/rolling_hitch_3.webp"
+   },
+   {
+    "text": "Tuck the end under this last turn to form a half hitch.",
+    "image": "assets/images/knots/rolling_hitch_4.webp"
+   },
+   {
+    "text": "Pull taut. The two riding turns grip when the strain comes on.",
+    "image": "assets/images/knots/rolling_hitch_5.webp",
+    "model": "assets/models/knot3d_rolling_hitch.glb"
+   }
+  ]
+ },
+ {
+  "name": "Timber Hitch",
+  "level": 1,
+  "type": "Hitch",
+  "use": "Securing to or holding together irregular objects, e.g. a bundle of spars. Used to start square and diagonal lashings.",
+  "steps": [
+   {
+    "text": "Pass the working end round the object.",
+    "image": "assets/images/knots/timber_hitch_1.webp"
+   },
+   {
+    "text": "Take the end round the standing part.",
+    "image": "assets/images/knots/timber_hitch_2.webp"
+   },
+   {
+    "text": "Twist the end round its own part at least three times.",
+    "image": "assets/images/knots/timber_hitch_3.webp"
+   },
+   {
+    "text": "Pull on the standing part so the turns jam against the object.",
+    "image": "assets/images/knots/timber_hitch_4.webp",
+    "model": "assets/models/knot3d_timber_hitch.glb"
+   }
+  ]
+ },
+ {
+  "name": "Heaving Line Knot",
+  "level": 1,
+  "type": "Knot",
+  "use": "Weights the end of a heaving line so it can be thrown. A heaving line is a messenger used to pass hawsers from ship to shore.",
+  "steps": [
+   {
+    "text": "Form a long bight near the end of the heaving line.",
+    "image": "assets/images/knots/heaving_line_knot_1.webp"
+   },
+   {
+    "text": "Bring the working end back up beside the bight, ready to wrap.",
+    "image": "assets/images/knots/heaving_line_knot_2.webp"
+   },
+   {
+    "text": "Wrap the working end tightly round both parts of the bight, working down towards the end of the bight.",
+    "image": "assets/images/knots/heaving_line_knot_3.webp"
+   },
+   {
+    "text": "Pass the working end through the small loop left at the end of the bight.",
+    "image": "assets/images/knots/heaving_line_knot_4.webp"
+   },
+   {
+    "text": "Pull the standing part to lock the end in place.",
+    "image": "assets/images/knots/heaving_line_knot_5.webp",
+    "model": "assets/models/knot3d_heaving_line_knot.glb"
+   }
+  ]
+ },
+ {
+  "name": "Running Bowline",
+  "level": 2,
+  "type": "Knot",
+  "use": "Making a temporary running eye (a noose) that slides along the rope.",
+  "steps": [
+   {
+    "text": "Pass the working end round the standing part to form a large loop.",
+    "image": "assets/images/knots/running_bowline_1.webp"
+   },
+   {
+    "text": "With the working end, make a small loop in its own part, not in the standing part.",
+    "image": "assets/images/knots/running_bowline_2.webp"
+   },
+   {
+    "text": "Tie a bowline using that small loop: up through it, round behind, and back down.",
+    "image": "assets/images/knots/running_bowline_3.webp"
+   },
+   {
+    "text": "Tighten. The finished knot slides along the standing part.",
+    "image": "assets/images/knots/running_bowline_4.webp",
+    "model": "assets/models/knot3d_running_bowline.glb"
+   }
+  ]
+ },
+ {
+  "name": "Bowline on the Bight",
+  "level": 2,
+  "type": "Knot",
+  "use": "Making two fixed loops in the middle of a rope, where neither end is free.",
+  "steps": [
+   {
+    "text": "Double a section of the rope and form a small loop (eye) in the doubled part.",
+    "image": "assets/images/knots/bowline_on_the_bight_1.webp"
+   },
+   {
+    "text": "Pass the doubled end (the bight) up through the eye, forming a double loop below it.",
+    "image": "assets/images/knots/bowline_on_the_bight_2.webp"
+   },
+   {
+    "text": "Open out the bight and bring it down to the bottom of the double loop.",
+    "image": "assets/images/knots/bowline_on_the_bight_3.webp"
+   },
+   {
+    "text": "Pass it over the whole double loop and up to the top of the eye.",
+    "image": "assets/images/knots/bowline_on_the_bight_4.webp"
+   },
+   {
+    "text": "Seat the knot by pulling on the double loop while holding the standing parts.",
+    "image": "assets/images/knots/bowline_on_the_bight_5.webp",
+    "model": "assets/models/knot3d_bowline_on_the_bight.glb"
+   }
+  ]
+ },
+ {
+  "name": "Constrictor Knot",
+  "level": 2,
+  "type": "Hitch",
+  "use": "The most secure binding knot, e.g. holding a thimble in place before splicing. It grips tighter under load and does not loosen.",
+  "steps": [
+   {
+    "text": "Pass the working end round the object.",
+    "image": "assets/images/knots/constrictor_knot_1.webp"
+   },
+   {
+    "text": "Bring it diagonally across the standing part and round the object again.",
+    "image": "assets/images/knots/constrictor_knot_2.webp"
+   },
+   {
+    "text": "Tuck the end under the diagonal crossing AND under the first turn, so it forms an overhand knot beneath the crossing.",
+    "image": "assets/images/knots/constrictor_knot_3.webp"
+   },
+   {
+    "text": "Pull both ends hard. It is so tight it is usually cut off to remove it.",
+    "image": "assets/images/knots/constrictor_knot_4.webp",
+    "model": "assets/models/knot3d_constrictor_knot.glb",
+    "safety": [
+     "knife"
+    ]
+   }
+  ],
+  "safety": [
+   "knife"
+  ]
+ },
+ {
+  "name": "Lorry Driver's (Waggoner's) Hitch",
+  "level": 2,
+  "type": "Hitch",
+  "use": "Gaining purchase to haul a line very taut, e.g. cover lanyards or frapping lines.",
+  "steps": [
+   {
+    "text": "Tie a slipped half hitch in the middle of the rope to make a loop.",
+    "image": "assets/images/knots/lorry_drivers_hitch_1.webp"
+   },
+   {
+    "text": "Lead the end round or through the securing point.",
+    "image": "assets/images/knots/lorry_drivers_hitch_2.webp"
+   },
+   {
+    "text": "Bring the end back up and through the loop.",
+    "image": "assets/images/knots/lorry_drivers_hitch_3.webp"
+   },
+   {
+    "text": "Haul the end down to tighten. The loop acts like a pulley.",
+    "image": "assets/images/knots/lorry_drivers_hitch_4.webp"
+   },
+   {
+    "text": "Secure with two half hitches round the line (or a rolling hitch).",
+    "image": "assets/images/knots/lorry_drivers_hitch_5.webp",
+    "model": "assets/models/knot3d_lorry_drivers_waggoners_hitch.glb"
+   }
+  ]
+ },
+ {
+  "name": "Hunter's Bend",
+  "level": 2,
+  "type": "Bend",
+  "use": "Joining two lines (also called the rigger's bend). Made of interlocking overhand knots and can jam under moderate strain.",
+  "steps": [
+   {
+    "text": "Lay the two ends side by side, overlapping and pointing in opposite directions.",
+    "image": "assets/images/knots/hunters_bend_1.webp"
+   },
+   {
+    "text": "Make a loop in each rope, laying one loop over the other.",
+    "image": "assets/images/knots/hunters_bend_2.webp"
+   },
+   {
+    "text": "Pass the end of the first rope through the middle of both loops.",
+    "image": "assets/images/knots/hunters_bend_3.webp"
+   },
+   {
+    "text": "Pass the end of the second rope through the middle of both loops, the opposite way.",
+    "image": "assets/images/knots/hunters_bend_4.webp"
+   },
+   {
+    "text": "Pull on the standing parts to draw the knot tight.",
+    "image": "assets/images/knots/hunters_bend_5.webp",
+    "model": "assets/models/knot3d_hunters_bend.glb"
+   }
+  ]
+ },
+ {
+  "name": "Monkey's Fist",
+  "level": 3,
+  "type": "Knot",
+  "use": "A more permanent weight on the end of a heaving line. NEVER add extra weights inside it.",
+  "steps": [
+   {
+    "text": "Wrap the line three times round your fingers to make the first set of turns.",
+    "image": "assets/images/knots/monkeys_fist_1.webp"
+   },
+   {
+    "text": "Take three turns round the first set, at right angles to them.",
+    "image": "assets/images/knots/monkeys_fist_2.webp"
+   },
+   {
+    "text": "Pass the end through the first set and round the outside of the second set, three times.",
+    "image": "assets/images/knots/monkeys_fist_3.webp"
+   },
+   {
+    "text": "Work the knot tight a little at a time, then finish the end off neatly.",
+    "image": "assets/images/knots/monkeys_fist_4.webp",
+    "model": "assets/models/knot3d_monkeys_fist.glb"
+   }
+  ]
+ },
+ {
+  "name": "Marling Hitch",
+  "level": 2,
+  "type": "Hitch",
+  "use": "Lashing long bundles such as awnings. A run of close marling hitches is called marling down.",
+  "steps": [
+   {
+    "text": "Secure the lashing to one end of the bundle (a timber hitch is usual if there is no eye).",
+    "image": "assets/images/knots/marling_hitch_1.webp"
+   },
+   {
+    "text": "Take a turn round the bundle a short way along.",
+    "image": "assets/images/knots/marling_hitch_2.webp"
+   },
+   {
+    "text": "Bring the end round and up just to the left of the turn, over the lashing, then under the turn, so it jams against the bundle.",
+    "image": "assets/images/knots/marling_hitch_3.webp"
+   },
+   {
+    "text": "Haul taut and repeat at regular intervals along the bundle.",
+    "image": "assets/images/knots/marling_hitch_4.webp"
+   },
+   {
+    "text": "Finish off securely at the far end.",
+    "image": "assets/images/knots/marling_hitch_5.webp",
+    "model": "assets/models/knot3d_marling_hitch.glb"
+   }
+  ]
+ },
+ {
+  "name": "Common Whipping",
+  "level": 2,
+  "type": "Whipping",
+  "use": "Stops the end of a rope fraying.",
+  "steps": [
+   {
+    "text": "Lay the end of the twine along the rope, pointing towards the rope's end.",
+    "image": "assets/images/knots/common_whipping_1.webp"
+   },
+   {
+    "text": "Pass turns of twine over it, against the lay, working towards the end of the rope. Haul each turn taut.",
+    "image": "assets/images/knots/common_whipping_2.webp"
+   },
+   {
+    "text": "Lay the other end of the twine along the rope and pass the remaining turns over it, taking the bight over the rope's end each time.",
+    "image": "assets/images/knots/common_whipping_3.webp"
+   },
+   {
+    "text": "When the bight gets too small, haul the second end through until taut.",
+    "image": "assets/images/knots/common_whipping_4.webp"
+   },
+   {
+    "text": "Cut off the spare end neatly.",
+    "image": "assets/images/knots/common_whipping_5.webp",
+    "model": "assets/models/knot3d_common_whipping.glb",
+    "safety": [
+     "knife"
+    ]
+   }
+  ],
+  "safety": [
+   "knife"
+  ]
+ },
+ {
+  "name": "West Country Whipping",
+  "level": 2,
+  "type": "Whipping",
+  "use": "A simple, secure whipping that can be put on anywhere along a rope.",
+  "steps": [
+   {
+    "text": "Middle the twine on the rope (a constrictor knot is a secure start).",
+    "image": "assets/images/knots/west_country_whipping_1.webp"
+   },
+   {
+    "text": "Pass the two ends round the rope in opposite directions and half-knot them on the other side.",
+    "image": "assets/images/knots/west_country_whipping_2.webp"
+   },
+   {
+    "text": "Bring the ends round again and half-knot them on the first side.",
+    "image": "assets/images/knots/west_country_whipping_3.webp"
+   },
+   {
+    "text": "Keep going, half-knotting every half turn on alternate sides.",
+    "image": "assets/images/knots/west_country_whipping_4.webp"
+   },
+   {
+    "text": "Finish with a reef knot.",
+    "image": "assets/images/knots/west_country_whipping_5.webp",
+    "model": "assets/models/knot3d_west_country_whipping.glb",
+    "safety": [
+     "knife"
+    ]
+   }
+  ],
+  "safety": [
+   "knife"
+  ]
+ },
+ {
+  "name": "Sailmaker's Whipping",
+  "level": 2,
+  "type": "Whipping",
+  "use": "The most secure whipping. Can only be used on hawser-laid rope.",
+  "steps": [
+   {
+    "text": "Unlay the end of the rope by about three times its diameter.",
+    "image": "assets/images/knots/sailmakers_whipping_1.webp"
+   },
+   {
+    "text": "Pass a long bight of twine over the middle strand only, with both ends towards you.",
+    "image": "assets/images/knots/sailmakers_whipping_2.webp"
+   },
+   {
+    "text": "Lay the rope back up. With the long end, pass the turns of the whipping towards the end of the rope, against the lay.",
+    "image": "assets/images/knots/sailmakers_whipping_3.webp"
+   },
+   {
+    "text": "Take the bight up outside the whipping following the lay of its strand, and pass it over that strand at the end.",
+    "image": "assets/images/knots/sailmakers_whipping_4.webp"
+   },
+   {
+    "text": "Haul the short end to tighten the bight, bring it up outside following the lay, and reef knot the ends in the middle of the rope.",
+    "image": "assets/images/knots/sailmakers_whipping_5.webp",
+    "model": "assets/models/knot3d_sailmakers_whipping.glb",
+    "safety": [
+     "knife"
+    ]
+   }
+  ],
+  "safety": [
+   "knife"
+  ]
+ },
+ {
+  "name": "Soft Eye Splice",
+  "level": 2,
+  "type": "Splice",
+  "use": "Making a permanent eye in the end of hawser-laid rope. Splices are stronger than knots and permanent.",
+  "steps": [
+   {
+    "text": "Whip the rope about 20 times its diameter from the end, unlay it to the whipping, and whip each strand.",
+    "image": "assets/images/knots/soft_eye_splice_1.webp"
+   },
+   {
+    "text": "Bend the rope back to form the eye, with the left and middle strands lying on top of the standing part.",
+    "image": "assets/images/knots/soft_eye_splice_2.webp"
+   },
+   {
+    "text": "Tuck the middle strand, from right to left, under the nearest strand of the standing part.",
+    "image": "assets/images/knots/soft_eye_splice_3.webp"
+   },
+   {
+    "text": "Tuck the left strand, right to left, under the next strand.",
+    "image": "assets/images/knots/soft_eye_splice_4.webp"
+   },
+   {
+    "text": "Turn the rope over and tuck the last strand under the remaining free strand.",
+    "image": "assets/images/knots/soft_eye_splice_5.webp"
+   },
+   {
+    "text": "Heave each strand taut. Tuck all three a second and third time (five times in man-made fibre).",
+    "image": "assets/images/knots/soft_eye_splice_6.webp"
+   },
+   {
+    "text": "Finish by tapering or dogging the ends.",
+    "image": "assets/images/knots/soft_eye_splice_7.webp",
+    "model": "assets/models/knot3d_soft_eye_splice.glb",
+    "safety": [
+     "knife"
+    ]
+   }
+  ],
+  "safety": [
+   "knife"
+  ]
+ },
+ {
+  "name": "Short Splice",
+  "level": 2,
+  "type": "Splice",
+  "use": "Joining two ropes that do not need to pass through a block.",
+  "steps": [
+   {
+    "text": "Whip each rope 20 times its diameter from the end, unlay to the whipping, and whip each strand.",
+    "image": "assets/images/knots/short_splice_1.webp"
+   },
+   {
+    "text": "Marry the two ropes so each strand lies between two strands of the other rope.",
+    "image": "assets/images/knots/short_splice_2.webp"
+   },
+   {
+    "text": "Stop the strands of one rope to the other rope to hold the marry.",
+    "image": "assets/images/knots/short_splice_3.webp"
+   },
+   {
+    "text": "Tuck each strand of the free side over one strand and under the next, against the lay.",
+    "image": "assets/images/knots/short_splice_4.webp"
+   },
+   {
+    "text": "Remove the stop and tuck the other three strands the same way.",
+    "image": "assets/images/knots/short_splice_5.webp"
+   },
+   {
+    "text": "Heave all six strands taut. Make three full tucks in total (five in man-made fibre), then finish off.",
+    "image": "assets/images/knots/short_splice_6.webp",
+    "model": "assets/models/knot3d_short_splice.glb",
+    "safety": [
+     "knife"
+    ]
+   }
+  ],
+  "safety": [
+   "knife"
+  ]
+ },
+ {
+  "name": "Flat Seam",
+  "level": 2,
+  "type": "Sailmaking",
+  "use": "Joins two pieces of canvas where strength is not an issue. Also used for patching.",
+  "steps": [
+   {
+    "text": "Lay the selvedge edge of one piece along the seam line of the other.",
+    "image": "assets/images/knots/flat_seam_1.webp"
+   },
+   {
+    "text": "Hold it in place with a few tack stitches, hiding the knot under the edge.",
+    "image": "assets/images/knots/flat_seam_2.webp"
+   },
+   {
+    "text": "Keep the work flat and sew away from you. Push the needle in at 45° so the stitches lie at right angles to the edge, about 3 to the inch.",
+    "image": "assets/images/knots/flat_seam_3.webp",
+    "safety": [
+     "needle"
+    ]
+   },
+   {
+    "text": "Turn the work over and sew the other selvedge the same way.",
+    "image": "assets/images/knots/flat_seam_4.webp",
+    "model": "assets/models/knot3d_flat_seam.glb",
+    "safety": [
+     "needle"
+    ]
+   }
+  ],
+  "safety": [
+   "needle"
+  ]
+ },
+ {
+  "name": "Round Seam",
+  "level": 2,
+  "type": "Sailmaking",
+  "use": "Joins pieces of canvas more strongly than a flat seam.",
+  "steps": [
+   {
+    "text": "Fold one piece at the seam line and rub it down to make a sharp crease.",
+    "image": "assets/images/knots/round_seam_1.webp"
+   },
+   {
+    "text": "Line up the selvedge of the second piece with the fold and tack it in place.",
+    "image": "assets/images/knots/round_seam_2.webp"
+   },
+   {
+    "text": "Sew over the edges with each stitch at 45°, about 4 to the inch, and finish with a hidden knot.",
+    "image": "assets/images/knots/round_seam_3.webp",
+    "safety": [
+     "needle"
+    ]
+   },
+   {
+    "text": "Open the pieces out and rub the seam flat. A second row of stitches along the fold makes a double round seam.",
+    "image": "assets/images/knots/round_seam_4.webp",
+    "model": "assets/models/knot3d_round_seam.glb"
+   }
+  ],
+  "safety": [
+   "needle"
+  ]
+ },
+ {
+  "name": "Sailmaker's Darn",
+  "level": 2,
+  "type": "Sailmaking",
+  "use": "Repairs a tear in canvas.",
+  "steps": [
+   {
+    "text": "Use doubled twine for strength. Start about 1 cm before the tear and finish about 1 cm after it.",
+    "image": "assets/images/knots/sailmakers_darn_1.webp"
+   },
+   {
+    "text": "Bring the needle up from the bottom and across the tear. Each stitch is about 25 mm long, half on each side of the tear.",
+    "image": "assets/images/knots/sailmakers_darn_2.webp",
+    "safety": [
+     "needle"
+    ]
+   },
+   {
+    "text": "Take the twine over the last stitch and down the tear to the start of the next, keeping the stitches even.",
+    "image": "assets/images/knots/sailmakers_darn_3.webp"
+   },
+   {
+    "text": "Carry on to about 1 cm past the tear and finish off with a hidden knot.",
+    "image": "assets/images/knots/sailmakers_darn_4.webp",
+    "model": "assets/models/knot3d_sailmakers_darn.glb"
+   }
+  ],
+  "safety": [
+   "needle"
+  ]
+ },
+ {
+  "name": "Tabling",
+  "level": 2,
+  "type": "Sailmaking",
+  "use": "Gives canvas a neat, fray-free edge and strengthens edges that need grommets.",
+  "steps": [
+   {
+    "text": "Start with the raw edge of the canvas that needs finishing.",
+    "image": "assets/images/knots/tabling_1.webp"
+   },
+   {
+    "text": "Turn the edge over on itself twice, so the raw edge is hidden inside the fold.",
+    "image": "assets/images/knots/tabling_2.webp"
+   },
+   {
+    "text": "Sew the turned edge down to the canvas with a flat seam.",
+    "image": "assets/images/knots/tabling_3.webp",
+    "model": "assets/models/knot3d_tabling.glb",
+    "safety": [
+     "needle"
+    ]
+   }
+  ],
+  "safety": [
+   "needle"
+  ]
+ },
+ {
+  "name": "Patching",
+  "level": 2,
+  "type": "Sailmaking",
+  "use": "Repairs damaged canvas with a patch.",
+  "steps": [
+   {
+    "text": "Cut a patch big enough to cover the damage with a good margin all round.",
+    "image": "assets/images/knots/patching_1.webp",
+    "safety": [
+     "knife"
+    ]
+   },
+   {
+    "text": "Lay the patch over the damage, turn its edges in and tack the corners.",
+    "image": "assets/images/knots/patching_2.webp"
+   },
+   {
+    "text": "Sew all round the edge of the patch with a flat seam.",
+    "image": "assets/images/knots/patching_3.webp",
+    "safety": [
+     "needle"
+    ]
+   },
+   {
+    "text": "Turn the work over, cut away the damaged canvas, turn in the raw edges and flat seam them down.",
+    "image": "assets/images/knots/patching_4.webp",
+    "model": "assets/models/knot3d_patching.glb",
+    "safety": [
+     "knife"
+    ]
+   }
+  ],
+  "safety": [
+   "knife",
+   "needle"
+  ]
+ },
+ {
+  "name": "Grommet Eyelet (Tap and Die)",
+  "level": 3,
+  "type": "Sailmaking",
+  "use": "Puts a brass grommet eyelet into canvas, making a hole that will not fray, for lashings and lanyards: for example along the ends of a hammock or the edge of a cover.",
+  "safety": [
+   "knife"
+  ],
+  "steps": [
+   {
+    "text": "Mark the position of each eyelet on the back of the canvas, by tracing round the inside of the eyelet. Check the spacing of every one: for a hammock, about 8 inches apart.",
+    "image": "assets/images/knots/grommet_eyelet_tap_and_die_1.webp"
+   },
+   {
+    "text": "Cut the hole with a hole punch, or a sharp knife or scissors. Cut it carefully: too big and the canvas pulls away, too small and it bunches up.",
+    "image": "assets/images/knots/grommet_eyelet_tap_and_die_2.webp",
+    "safety": [
+     "knife"
+    ]
+   },
+   {
+    "text": "Push the eyelet (the part with the barrel) through the hole from the front of the canvas.",
+    "image": "assets/images/knots/grommet_eyelet_tap_and_die_3.webp"
+   },
+   {
+    "text": "Turn the canvas over and put the washer over the barrel where it comes through on the back.",
+    "image": "assets/images/knots/grommet_eyelet_tap_and_die_4.webp"
+   },
+   {
+    "text": "On a sturdy surface, put the die under the front of the eyelet and the tap in the barrel on top. Strike the tap firmly with a hammer or mallet until the barrel rolls over and grips the washer.",
+    "image": "assets/images/knots/grommet_eyelet_tap_and_die_5.webp"
+   },
+   {
+    "text": "The eyelet is set: the barrel is rolled over the washer, holding it firmly in the canvas.",
+    "image": "assets/images/knots/grommet_eyelet_tap_and_die_6.webp",
+    "model": "assets/models/knot3d_grommet_eyelet_tap_and_die.glb"
+   }
+  ]
+ },
+ {
+  "name": "Crown Knot",
+  "level": 3,
+  "type": "Knot",
+  "use": "Leaves the three strands pointing back along the rope. Used to begin a back splice and as a base for other knots.",
+  "steps": [
+   {
+    "text": "Whip the rope about 12 times its diameter from the end, unlay the strands and whip their ends.",
+    "image": "assets/images/knots/crown_knot_1.webp"
+   },
+   {
+    "text": "Spread the strands out in the form of a star.",
+    "image": "assets/images/knots/crown_knot_2.webp"
+   },
+   {
+    "text": "Fold each strand over the next one in turn, going round the rope.",
+    "image": "assets/images/knots/crown_knot_3.webp"
+   },
+   {
+    "text": "Tuck the last strand through the bight made by the first.",
+    "image": "assets/images/knots/crown_knot_4.webp"
+   },
+   {
+    "text": "Work it tight. The strands now point back down the rope.",
+    "image": "assets/images/knots/crown_knot_5.webp",
+    "model": "assets/models/knot3d_crown_knot.glb"
+   }
+  ]
+ },
+ {
+  "name": "Wall Knot",
+  "level": 3,
+  "type": "Knot",
+  "use": "A crown knot turned upside down. Leaves the strands pointing in their original direction.",
+  "steps": [
+   {
+    "text": "Prepare the rope as for a crown knot.",
+    "image": "assets/images/knots/wall_knot_1.webp"
+   },
+   {
+    "text": "Pass strand A under strand B.",
+    "image": "assets/images/knots/wall_knot_2.webp"
+   },
+   {
+    "text": "Take B round A so as to enclose it, and pass it under C.",
+    "image": "assets/images/knots/wall_knot_3.webp"
+   },
+   {
+    "text": "Take C round B to enclose it and bring it up through the bight made by A.",
+    "image": "assets/images/knots/wall_knot_4.webp"
+   },
+   {
+    "text": "Work the knot tight.",
+    "image": "assets/images/knots/wall_knot_5.webp",
+    "model": "assets/models/knot3d_wall_knot.glb"
+   }
+  ]
+ },
+ {
+  "name": "Wall and Crown",
+  "level": 3,
+  "type": "Knot",
+  "use": "Stops a rope such as a rudder lanyard from unreeving. Also the base for more advanced knots.",
+  "steps": [
+   {
+    "text": "Whip the rope about 20 times its diameter from the end and unlay the strands.",
+    "image": "assets/images/knots/wall_and_crown_1.webp"
+   },
+   {
+    "text": "Make a wall knot first.",
+    "image": "assets/images/knots/wall_and_crown_2.webp"
+   },
+   {
+    "text": "Make a crown knot on top of the wall.",
+    "image": "assets/images/knots/wall_and_crown_3.webp"
+   },
+   {
+    "text": "Work the whole knot tight.",
+    "image": "assets/images/knots/wall_and_crown_4.webp",
+    "model": "assets/models/knot3d_wall_and_crown.glb"
+   }
+  ]
+ },
+ {
+  "name": "Crown and Wall",
+  "level": 3,
+  "type": "Knot",
+  "use": "Finishing off the end of seizings to stop them unreeving.",
+  "steps": [
+   {
+    "text": "Unlay the strands right down to the turns of the seizing.",
+    "image": "assets/images/knots/crown_and_wall_1.webp"
+   },
+   {
+    "text": "Form a crown as close as possible against the seizing.",
+    "image": "assets/images/knots/crown_and_wall_2.webp"
+   },
+   {
+    "text": "Make a wall underneath the crown.",
+    "image": "assets/images/knots/crown_and_wall_3.webp"
+   },
+   {
+    "text": "Haul taut, jamming the knot in tightly.",
+    "image": "assets/images/knots/crown_and_wall_4.webp",
+    "model": "assets/models/knot3d_crown_and_wall.glb"
+   }
+  ]
+ },
+ {
+  "name": "Turk's Head",
+  "level": 3,
+  "type": "Knot",
+  "use": "An ornamental knot. Can be made at the end of a rope, round its own bight, or round a rail or stanchion. Three or more parts followed round two or more times.",
+  "steps": [
+   {
+    "text": "Whip the rope at least 25 times its diameter from the end, unlay the strands to the whipping and whip their ends.",
+    "image": "assets/images/knots/turks_head_1.webp"
+   },
+   {
+    "text": "Make a wall knot, keeping it loose.",
+    "image": "assets/images/knots/turks_head_2.webp"
+   },
+   {
+    "text": "Make a crown knot on top of the wall. This is a wall and crown (manrope) knot. Keep it loose.",
+    "image": "assets/images/knots/turks_head_3.webp"
+   },
+   {
+    "text": "Tuck each strand so that it follows its own part, alongside itself.",
+    "image": "assets/images/knots/turks_head_4.webp"
+   },
+   {
+    "text": "Keep it loose and follow round again, so each strand makes three parts.",
+    "image": "assets/images/knots/turks_head_5.webp"
+   },
+   {
+    "text": "Carefully work the knot tight and trim the ends where they come out of the base.",
+    "image": "assets/images/knots/turks_head_6.webp",
+    "model": "assets/models/knot3d_turks_head.glb",
+    "safety": [
+     "knife"
+    ]
+   }
+  ],
+  "safety": [
+   "knife"
+  ]
+ },
+ {
+  "name": "Masthead Jury Knot",
+  "level": 3,
+  "type": "Knot",
+  "use": "An emergency knot with three loops round a central hole. Fitted over the head of a jury mast to take temporary stays.",
+  "steps": [
+   {
+    "text": "Make an underhand loop, then a second underhand loop that goes under the first.",
+    "image": "assets/images/knots/masthead_jury_knot_1.webp"
+   },
+   {
+    "text": "Make a third underhand loop that goes under the second.",
+    "image": "assets/images/knots/masthead_jury_knot_2.webp"
+   },
+   {
+    "text": "Pull the inner edge of each outer loop out to the opposite side, weaving over and under, and pull the top of the middle loop up.",
+    "image": "assets/images/knots/masthead_jury_knot_3.webp"
+   },
+   {
+    "text": "Put the knot over the mast and tighten it. Pull the ends aside.",
+    "image": "assets/images/knots/masthead_jury_knot_4.webp"
+   },
+   {
+    "text": "Seize the ends to the side loops. Fix blocks to the mast under the knot so it cannot slip down.",
+    "image": "assets/images/knots/masthead_jury_knot_5.webp",
+    "model": "assets/models/knot3d_masthead_jury_knot.glb"
+   }
+  ]
+ },
+ {
+  "name": "Back Splice",
+  "level": 3,
+  "type": "Splice",
+  "use": "Finishing the end of a rope to stop it unlaying. Never use it if the rope must pass through a block.",
+  "steps": [
+   {
+    "text": "Whip the rope 20 times its diameter from the end, unlay to the whipping and whip each strand.",
+    "image": "assets/images/knots/back_splice_1.webp"
+   },
+   {
+    "text": "Make a crown knot.",
+    "image": "assets/images/knots/back_splice_2.webp"
+   },
+   {
+    "text": "Tuck each strand over one strand and under the next, to the left and against the lay.",
+    "image": "assets/images/knots/back_splice_3.webp"
+   },
+   {
+    "text": "Pull the strands taut so the first tuck is even.",
+    "image": "assets/images/knots/back_splice_4.webp"
+   },
+   {
+    "text": "Tuck twice more in natural fibre (four more in man-made fibre).",
+    "image": "assets/images/knots/back_splice_5.webp",
+    "model": "assets/models/knot3d_back_splice.glb",
+    "safety": [
+     "knife"
+    ]
+   }
+  ],
+  "safety": [
+   "knife"
+  ]
+ },
+ {
+  "name": "Hard Eye Splice",
+  "level": 3,
+  "type": "Splice",
+  "use": "An eye spliced round a thimble, for use with shackles and rigging fittings.",
+  "steps": [
+   {
+    "text": "Prepare the rope as for a soft eye splice: whip it, unlay it to the whipping, and whip each strand.",
+    "image": "assets/images/knots/hard_eye_splice_1.webp"
+   },
+   {
+    "text": "Form the eye round the thimble, with the whipping near the neck, and hold it with stops at the crown and both necks.",
+    "image": "assets/images/knots/hard_eye_splice_2.webp"
+   },
+   {
+    "text": "Splice as for a soft eye splice, hauling each strand as taut as possible so the splice grips the thimble.",
+    "image": "assets/images/knots/hard_eye_splice_3.webp"
+   },
+   {
+    "text": "Remove the stops and check the thimble is gripped firmly (if not, start again). Finish by dogging the ends.",
+    "image": "assets/images/knots/hard_eye_splice_4.webp",
+    "model": "assets/models/knot3d_hard_eye_splice.glb",
+    "safety": [
+     "knife"
+    ]
+   }
+  ],
+  "safety": [
+   "knife"
+  ]
+ },
+ {
+  "name": "Running Turk's Head",
+  "level": 3,
+  "type": "Knot",
+  "use": "Also called the lanyard knot or diamond knot. Makes a fixed, decorative loop in the middle of a rope, for example on a knife lanyard.",
+  "steps": [
+   {
+    "text": "Start with a bight in the rope.",
+    "image": "assets/images/knots/running_turks_head_1.webp"
+   },
+   {
+    "text": "Make a loop in one end.",
+    "image": "assets/images/knots/running_turks_head_2.webp"
+   },
+   {
+    "text": "Pass the other end under, round and through the loop, to form a carrick bend.",
+    "image": "assets/images/knots/running_turks_head_3.webp"
+   },
+   {
+    "text": "Take one end round the outside and up through the centre.",
+    "image": "assets/images/knots/running_turks_head_4.webp"
+   },
+   {
+    "text": "Do the same with the other end.",
+    "image": "assets/images/knots/running_turks_head_5.webp"
+   },
+   {
+    "text": "Work both ends tight to form the knot, leaving a loop above it.",
+    "image": "assets/images/knots/running_turks_head_6.webp",
+    "model": "assets/models/knot3d_running_turks_head.glb"
+   }
+  ]
+ },
+ {
+  "name": "Single Strand Turk's Head",
+  "level": 3,
+  "type": "Knot",
+  "use": "A Turk's head made with one strand round a spar, such as a neckerchief slide. Three parts followed round three times.",
+  "steps": [
+   {
+    "text": "Lay the cord across the front of the spar. Y hangs at the back; X is the working end.",
+    "image": "assets/images/knots/single_strand_turks_head_1.webp"
+   },
+   {
+    "text": "Take X round the back and across the front again, under the first turn.",
+    "image": "assets/images/knots/single_strand_turks_head_2.webp"
+   },
+   {
+    "text": "Go round the back again and take X under the next turn.",
+    "image": "assets/images/knots/single_strand_turks_head_3.webp"
+   },
+   {
+    "text": "Then over, then under, keeping to the over and under pattern.",
+    "image": "assets/images/knots/single_strand_turks_head_4.webp"
+   },
+   {
+    "text": "X comes back beside Y. The first pass is done.",
+    "image": "assets/images/knots/single_strand_turks_head_5.webp"
+   },
+   {
+    "text": "Follow Y round twice more, so there are three parts all the way round. Work it tight and tuck the ends in.",
+    "image": "assets/images/knots/single_strand_turks_head_6.webp",
+    "model": "assets/models/knot3d_single_strand_turks_head.glb"
+   }
+  ]
+ },
+ {
+  "name": "Carrick Mat",
+  "level": 3,
+  "type": "Knot",
+  "use": "A small flat mat that looks like a carrick bend. Also a three-lead, four-bight Turk's head.",
+  "steps": [
+   {
+    "text": "Form a loop in the rope.",
+    "image": "assets/images/knots/carrick_mat_1.webp"
+   },
+   {
+    "text": "Lay the rope across the loop to make a second loop.",
+    "image": "assets/images/knots/carrick_mat_2.webp"
+   },
+   {
+    "text": "Pass the end across both loops, going alternately over and under.",
+    "image": "assets/images/knots/carrick_mat_3.webp"
+   },
+   {
+    "text": "Follow the same path round again, keeping to the over and under sequence.",
+    "image": "assets/images/knots/carrick_mat_4.webp"
+   },
+   {
+    "text": "Follow round a third time.",
+    "image": "assets/images/knots/carrick_mat_5.webp"
+   },
+   {
+    "text": "Tuck the ends in under a turn and secure them.",
+    "image": "assets/images/knots/carrick_mat_6.webp",
+    "model": "assets/models/knot3d_carrick_mat.glb"
+   }
+  ]
+ },
+ {
+  "name": "Chain Shortening",
+  "level": 3,
+  "type": "Knot",
+  "use": "Also called a chain sennit or daisy chain. Shortens a rope neatly and stops it tangling. It all pulls out again when the end is freed.",
+  "steps": [
+   {
+    "text": "Near the end, make an overhand knot but pull a small bight through instead of the end.",
+    "image": "assets/images/knots/chain_shortening_1.webp"
+   },
+   {
+    "text": "Pull a bight of the loose end through that loop.",
+    "image": "assets/images/knots/chain_shortening_2.webp"
+   },
+   {
+    "text": "Pull another bight through the new loop. Keep going until the rope is short enough.",
+    "image": "assets/images/knots/chain_shortening_3.webp"
+   },
+   {
+    "text": "To lock it, pass the end itself through the last loop.",
+    "image": "assets/images/knots/chain_shortening_4.webp",
+    "model": "assets/models/knot3d_chain_shortening.glb"
+   }
+  ]
+ },
+ {
+  "name": "Cockscombing",
+  "level": 3,
+  "type": "Knot",
+  "use": "Decorative hitching for rings, rails and handles. It also protects hands from hot surfaces.",
+  "steps": [
+   {
+    "text": "Bind three strands to the rail. Take the left strand round the rail from right to left and tuck the end under its own turn.",
+    "image": "assets/images/knots/cockscombing_1.webp"
+   },
+   {
+    "text": "Take the centre strand round above it, in the opposite direction, and tuck it under its turn.",
+    "image": "assets/images/knots/cockscombing_2.webp"
+   },
+   {
+    "text": "Take the right strand round above both, in the first direction, and tuck it under its turn.",
+    "image": "assets/images/knots/cockscombing_3.webp"
+   },
+   {
+    "text": "Slide the turns together and tighten. Repeat in the same order, each new turn above the last.",
+    "image": "assets/images/knots/cockscombing_4.webp"
+   },
+   {
+    "text": "When enough is covered, tuck the ends under the last turns and trim them.",
+    "image": "assets/images/knots/cockscombing_5.webp",
+    "model": "assets/models/knot3d_cockscombing.glb",
+    "safety": [
+     "knife"
+    ]
+   }
+  ],
+  "safety": [
+   "knife"
+  ]
+ },
+ {
+  "name": "Portuguese Sennit",
+  "level": 3,
+  "type": "Knot",
+  "use": "A flat sennit made of square knots tied round a core, used for lanyards, belts and handles.",
+  "steps": [
+   {
+    "text": "Hold two core strands down the middle, with a working strand on each side.",
+    "image": "assets/images/knots/portuguese_sennit_1.webp"
+   },
+   {
+    "text": "Take the left strand over the core and under the right strand.",
+    "image": "assets/images/knots/portuguese_sennit_2.webp"
+   },
+   {
+    "text": "Take the right strand under the core and up through the loop on the left. Pull tight: a half knot.",
+    "image": "assets/images/knots/portuguese_sennit_3.webp"
+   },
+   {
+    "text": "Repeat starting from the right, to complete a square knot.",
+    "image": "assets/images/knots/portuguese_sennit_4.webp"
+   },
+   {
+    "text": "Keep going, alternating sides, for the length you need.",
+    "image": "assets/images/knots/portuguese_sennit_5.webp",
+    "model": "assets/models/knot3d_portuguese_sennit.glb"
+   }
+  ]
+ },
+ {
+  "name": "Sennits",
+  "level": 3,
+  "type": "Knot",
+  "use": "Ways of plaiting several strands into a flat, square or round band. Every sennit follows its own rule, repeated evenly.",
+  "steps": [
+   {
+    "text": "Secure the ends of the strands together, for example with a whipping.",
+    "image": "assets/images/knots/sennits_1.webp"
+   },
+   {
+    "text": "Three-strand flat sennit: take the outside right strand into the centre, over the middle one.",
+    "image": "assets/images/knots/sennits_2.webp"
+   },
+   {
+    "text": "Then take the outside left strand into the centre.",
+    "image": "assets/images/knots/sennits_3.webp"
+   },
+   {
+    "text": "Repeat, keeping an even tension, until it is long enough. Your instructor has the rules for other sennits.",
+    "image": "assets/images/knots/sennits_4.webp",
+    "model": "assets/models/knot3d_sennits.glb"
+   }
+  ]
+ },
+ {
+  "name": "Common Strop",
+  "level": 3,
+  "type": "Splice",
+  "use": "An endless loop of rope made with a short splice, used to sling loads or as a strop on a block.",
+  "steps": [
+   {
+    "text": "Cut the rope to length and bend it into a ring. Whip and unlay both ends, allowing enough for the tucks.",
+    "image": "assets/images/knots/common_strop_1.webp",
+    "safety": [
+     "knife"
+    ]
+   },
+   {
+    "text": "Marry the two ends together, as for a short splice, and stop them to hold the marry.",
+    "image": "assets/images/knots/common_strop_2.webp"
+   },
+   {
+    "text": "Tuck each set of strands as for a short splice, making the full number of tucks.",
+    "image": "assets/images/knots/common_strop_3.webp"
+   },
+   {
+    "text": "Heave all the strands taut and finish off by dogging the ends.",
+    "image": "assets/images/knots/common_strop_4.webp",
+    "model": "assets/models/knot3d_common_strop.glb"
+   }
+  ],
+  "safety": [
+   "knife"
+  ]
+ },
+ {
+  "name": "Dogging",
+  "level": 3,
+  "type": "Splice",
+  "use": "The way to finish a splice so it cannot unlay. Strand ends are married together rather than cut off.",
+  "steps": [
+   {
+    "text": "After the last tuck, split each strand into two halves.",
+    "image": "assets/images/knots/dogging_1.webp"
+   },
+   {
+    "text": "Twist one half of each strand up tight with a half of the next strand, over the top of the standing strand between them.",
+    "image": "assets/images/knots/dogging_2.webp"
+   },
+   {
+    "text": "Put a West Country whipping round each pair (or tape and heat-seal man-made rope).",
+    "image": "assets/images/knots/dogging_3.webp",
+    "safety": [
+     "heat"
+    ]
+   },
+   {
+    "text": "Trim the ends carefully, not too close to the whipping.",
+    "image": "assets/images/knots/dogging_4.webp",
+    "model": "assets/models/knot3d_dogging.glb",
+    "safety": [
+     "knife"
+    ]
+   }
+  ],
+  "safety": [
+   "knife",
+   "heat"
+  ]
+ },
+ {
+  "name": "Palm and Needle Whipping",
+  "level": 3,
+  "type": "Whipping",
+  "use": "A very secure whipping that stands up well to wear, sewn on with a sailmaker's needle and palm.",
+  "steps": [
+   {
+    "text": "Knot the end of the waxed twine and push the needle through the centre of a strand, so the knot is held inside.",
+    "image": "assets/images/knots/palm_and_needle_whipping_1.webp",
+    "safety": [
+     "needle"
+    ]
+   },
+   {
+    "text": "Put on the required number of turns towards the rope's end, then push the needle under one strand.",
+    "image": "assets/images/knots/palm_and_needle_whipping_2.webp",
+    "safety": [
+     "needle"
+    ]
+   },
+   {
+    "text": "Follow the groove between the strands back over the turns, then up the next groove, so a diagonal of twine lies in every groove.",
+    "image": "assets/images/knots/palm_and_needle_whipping_3.webp"
+   },
+   {
+    "text": "Pull the twine under the whipping and trim the ends. Leave 3 to 5 mm of rope showing at the end.",
+    "image": "assets/images/knots/palm_and_needle_whipping_4.webp",
+    "model": "assets/models/knot3d_palm_and_needle_whipping.glb",
+    "safety": [
+     "knife"
+    ]
+   }
+  ],
+  "safety": [
+   "knife",
+   "needle"
+  ]
+ },
+ {
+  "name": "Mousing a Hook",
+  "level": 2,
+  "type": "Ropework",
+  "use": "Stops the load jumping out of an open hook. At Intermediate you mouse it with twine, as shown here; at Advanced, the same way with seizing wire.",
+  "steps": [
+   {
+    "text": "Cut twine about six times the gap between the bill and the shank of the hook.",
+    "image": "assets/images/knots/mousing_a_hook_1.webp",
+    "safety": [
+     "knife"
+    ]
+   },
+   {
+    "text": "Middle the twine, put the bight round the shank and pass the ends through the bight.",
+    "image": "assets/images/knots/mousing_a_hook_2.webp"
+   },
+   {
+    "text": "Wrap the ends tightly round the bill and back round the shank, twice, hauling the turns taut.",
+    "image": "assets/images/knots/mousing_a_hook_3.webp"
+   },
+   {
+    "text": "Bring one end up round the shank and, starting underneath, frap it round the turns from the shank to the bill.",
+    "image": "assets/images/knots/mousing_a_hook_4.webp"
+   },
+   {
+    "text": "Finish with a reef knot at the bill and cut off the spare twine.",
+    "image": "assets/images/knots/mousing_a_hook_5.webp",
+    "model": "assets/models/knot3d_mousing_a_hook.glb",
+    "safety": [
+     "knife"
+    ]
+   }
+  ],
+  "safety": [
+   "knife"
+  ]
+ },
+ {
+  "name": "Mousing a Shackle",
+  "level": 3,
+  "type": "Ropework",
+  "use": "Stops the pin of a screw shackle working loose. Always use seizing wire.",
+  "steps": [
+   {
+    "text": "Middle about 250 mm of seizing wire through the eye of the pin and twist the two parts together two or three times.",
+    "image": "assets/images/knots/mousing_a_shackle_1.webp",
+    "safety": [
+     "wire"
+    ]
+   },
+   {
+    "text": "Pass the ends in opposite directions three or four times round the shank of the shackle and back through the eye, keeping each turn tight.",
+    "image": "assets/images/knots/mousing_a_shackle_2.webp"
+   },
+   {
+    "text": "Twist the ends tightly together two or three times, cut the spare off 20 mm from the twist and bend the ends down.",
+    "image": "assets/images/knots/mousing_a_shackle_3.webp",
+    "model": "assets/models/knot3d_mousing_a_shackle.glb",
+    "safety": [
+     "wire"
+    ]
+   }
+  ],
+  "safety": [
+   "wire"
+  ]
+ },
+ {
+  "name": "Square Lashing",
+  "level": 2,
+  "type": "Lashing",
+  "use": "Secures two spars that cross at right angles.",
+  "steps": [
+   {
+    "text": "Make the rope fast to one of the spars with a timber hitch and haul it taut.",
+    "image": "assets/images/knots/square_lashing_1.webp"
+   },
+   {
+    "text": "Cross the spars, with the smaller spar lying underneath.",
+    "image": "assets/images/knots/square_lashing_2.webp"
+   },
+   {
+    "text": "Bring the rope up over the larger spar, down and under the smaller, up and over the larger, and so on until enough turns have been taken. On the larger spar each turn lies outside the last; on the smaller spar each lies inside the last, so there are no riding turns.",
+    "image": "assets/images/knots/square_lashing_3.webp"
+   },
+   {
+    "text": "Take two or three frapping turns round the parts between the spars.",
+    "image": "assets/images/knots/square_lashing_4.webp"
+   },
+   {
+    "text": "Make fast with a clove hitch round one of the spars (or round all parts).",
+    "image": "assets/images/knots/square_lashing_5.webp",
+    "model": "assets/models/knot3d_square_lashing.glb"
+   }
+  ]
+ },
+ {
+  "name": "Diagonal Lashing",
+  "level": 2,
+  "type": "Lashing",
+  "use": "Secures two spars that cross at an acute angle.",
+  "steps": [
+   {
+    "text": "Make the rope fast as for a square lashing, and pass as many turns as are needed diagonally round both spars.",
+    "image": "assets/images/knots/diagonal_lashing_1.webp"
+   },
+   {
+    "text": "Bring the end up over one spar and take a few more turns across the opposite diagonal.",
+    "image": "assets/images/knots/diagonal_lashing_2.webp"
+   },
+   {
+    "text": "Take two or three frapping turns round the parts between the spars.",
+    "image": "assets/images/knots/diagonal_lashing_3.webp"
+   },
+   {
+    "text": "Finish off with a clove hitch, as for a square lashing.",
+    "image": "assets/images/knots/diagonal_lashing_4.webp",
+    "model": "assets/models/knot3d_diagonal_lashing.glb"
+   }
+  ]
+ },
+ {
+  "name": "Sheer Legs Head Lashing",
+  "level": 2,
+  "type": "Lashing",
+  "use": "Lashes the two legs of a pair of sheers together where they cross (the crutch).",
+  "steps": [
+   {
+    "text": "Cross the legs and make the lashing fast to one leg with a timber hitch, either above or below the cross.",
+    "image": "assets/images/knots/sheer_legs_head_lashing_1.webp"
+   },
+   {
+    "text": "Take enough round turns round both legs to cover the cross, usually 14 or more.",
+    "image": "assets/images/knots/sheer_legs_head_lashing_2.webp"
+   },
+   {
+    "text": "Bring the end up between the legs, pass it down between them on the opposite side of the cross and up again, to form a frapping turn. Apply four or five frapping turns.",
+    "image": "assets/images/knots/sheer_legs_head_lashing_3.webp"
+   },
+   {
+    "text": "Finish with a clove hitch round the leg opposite the one the lashing was started on.",
+    "image": "assets/images/knots/sheer_legs_head_lashing_4.webp",
+    "model": "assets/models/knot3d_sheer_legs_head_lashing.glb"
+   }
+  ]
+ },
+ {
+  "name": "Gyn Head Lashing",
+  "level": 2,
+  "type": "Lashing",
+  "use": "Lashes the heads of the three legs of a gyn together.",
+  "steps": [
+   {
+    "text": "Mark the position of the head lashing on all three legs. Lay them parallel, about 50 mm apart, with the heel of the centre leg (the prypole) pointing the opposite way to the two outside legs (the cheeks).",
+    "image": "assets/images/knots/gyn_head_lashing_1.webp"
+   },
+   {
+    "text": "Make the lashing fast to one of the cheeks with a clove hitch.",
+    "image": "assets/images/knots/gyn_head_lashing_2.webp"
+   },
+   {
+    "text": "Pass the lashing over and under the legs, figure-of-eight fashion, for enough turns.",
+    "image": "assets/images/knots/gyn_head_lashing_3.webp"
+   },
+   {
+    "text": "Take frapping turns round the lashing between each pair of legs.",
+    "image": "assets/images/knots/gyn_head_lashing_4.webp"
+   },
+   {
+    "text": "Finish with a clove hitch on the other cheek.",
+    "image": "assets/images/knots/gyn_head_lashing_5.webp",
+    "model": "assets/models/knot3d_gyn_head_lashing.glb"
+   }
+  ]
+ },
+ {
+  "name": "Dipping the Eye",
+  "level": 1,
+  "type": "Ropework",
+  "use": "Puts a second eye on a bollard that already has one on it, so that either can be lifted off without disturbing the other.",
+  "steps": [
+   {
+    "text": "A bollard already has the eye of one line on it. Bring the eye of the second line to it.",
+    "image": "assets/images/knots/dipping_the_eye_1.webp"
+   },
+   {
+    "text": "Take the second eye up through the first eye, from underneath.",
+    "image": "assets/images/knots/dipping_the_eye_2.webp"
+   },
+   {
+    "text": "Put the second eye over the bollard. Either eye can now be lifted off without disturbing the other.",
+    "image": "assets/images/knots/dipping_the_eye_3.webp",
+    "model": "assets/models/knot3d_dipping_the_eye.glb"
+   }
+  ]
+ },
+ {
+  "name": "Belaying to a Staghorn",
+  "level": 1,
+  "type": "Ropework",
+  "use": "Makes a rope fast to a staghorn (or cleat) so it holds under strain but can be cast off, or checked, at a moment's notice.",
+  "steps": [
+   {
+    "text": "Take a turn round the barrel of the staghorn, below the horns.",
+    "image": "assets/images/knots/belaying_to_a_staghorn_1.webp"
+   },
+   {
+    "text": "Then take figure-of-eight turns round the horns, crossing in front of the barrel.",
+    "image": "assets/images/knots/belaying_to_a_staghorn_2.webp"
+   },
+   {
+    "text": "Carry on with as many figure-of-eight turns as are needed: about four turns in all, more if the rope is wet or slippery. Do not finish with a half hitch, as it may jam the turns: the rope must be ready to cast off at a moment's notice.",
+    "image": "assets/images/knots/belaying_to_a_staghorn_3.webp",
+    "model": "assets/models/knot3d_belaying_to_a_staghorn.glb"
+   }
+  ]
+ },
+ {
+  "name": "Common Whipping (Version 2)",
+  "level": 2,
+  "type": "Whipping",
+  "use": "Stops a rope fraying. This finish can also be used when the whipping is on the bight of the rope.",
+  "steps": [
+   {
+    "text": "Lay the end of the twine along the rope, as for the first version.",
+    "image": "assets/images/knots/common_whipping_version_2_1.webp"
+   },
+   {
+    "text": "Pass turns of twine over it, against the lay, hauling each one taut.",
+    "image": "assets/images/knots/common_whipping_version_2_2.webp"
+   },
+   {
+    "text": "Take the last three or four turns loosely over a finger.",
+    "image": "assets/images/knots/common_whipping_version_2_3.webp"
+   },
+   {
+    "text": "Pass the end back through these loose turns.",
+    "image": "assets/images/knots/common_whipping_version_2_4.webp"
+   },
+   {
+    "text": "Work the turns taut one by one, then haul the end taut and cut it off.",
+    "image": "assets/images/knots/common_whipping_version_2_5.webp",
+    "model": "assets/models/knot3d_common_whipping_version_2.glb",
+    "safety": [
+     "knife"
+    ]
+   }
+  ],
+  "safety": [
+   "knife"
+  ]
+ },
+ {
+  "name": "Rope Grommet",
+  "level": 2,
+  "type": "Ropework",
+  "use": "A ring of rope made from a single strand (a grommet strop), used as a strop. NFC rope only.",
+  "steps": [
+   {
+    "text": "Cut a length of rope 3½ times the circumference of the grommet you want, and unlay one strand, taking care not to disturb its lay. (Each strand makes one grommet; a right-hand rope makes a right-hand grommet.)",
+    "image": "assets/images/knots/rope_grommet_1.webp",
+    "safety": [
+     "knife"
+    ]
+   },
+   {
+    "text": "Close the strand up to form a ring of the size you want.",
+    "image": "assets/images/knots/rope_grommet_2.webp"
+   },
+   {
+    "text": "Pass the ends round and round in their original lay, filling the gaps.",
+    "image": "assets/images/knots/rope_grommet_3.webp"
+   },
+   {
+    "text": "Carry on until all the gaps are filled and the ends meet.",
+    "image": "assets/images/knots/rope_grommet_4.webp"
+   },
+   {
+    "text": "Finish off as for a long splice: half-knot the ends together and tuck them.",
+    "image": "assets/images/knots/rope_grommet_5.webp",
+    "model": "assets/models/knot3d_rope_grommet.glb"
+   }
+  ],
+  "safety": [
+   "knife"
+  ]
+ },
+ {
+  "name": "Coiling Down a Rope",
+  "level": 1,
+  "type": "Ropework",
+  "use": "Stows a rope on deck so it is clear and ready for use. Right-hand laid rope is coiled down clockwise.",
+  "steps": [
+   {
+    "text": "Lay the rope out as straight as possible along the deck.",
+    "image": "assets/images/knots/coiling_down_a_rope_1.webp"
+   },
+   {
+    "text": "Start close to where the standing part is made fast. Lay each loop flat on top of the one below it, clockwise for right-hand laid rope.",
+    "image": "assets/images/knots/coiling_down_a_rope_2.webp"
+   },
+   {
+    "text": "Carry on until you reach the bare end, keeping the loops as large as the space allows.",
+    "image": "assets/images/knots/coiling_down_a_rope_3.webp"
+   },
+   {
+    "text": "Turn the coil over, so the part that will run out first is on top and the rope runs out clear.",
+    "image": "assets/images/knots/coiling_down_a_rope_4.webp",
+    "model": "assets/models/knot3d_coiling_down_a_rope.glb"
+   }
+  ]
+ },
+ {
+  "name": "Faking a Rope",
+  "level": 1,
+  "type": "Ropework",
+  "use": "Lays a rope down so it can be paid out quickly. A faked rope has fewer turns in it than a coiled one, so it runs out with less chance of snarling. All Class II ropes are faked.",
+  "steps": [
+   {
+    "text": "Lay the rope down in long fakes, as long as the space allows.",
+    "image": "assets/images/knots/faking_a_rope_1.webp"
+   },
+   {
+    "text": "Turn it back at the end of each fake and lay the next fake alongside. Lay each bight at the end of a fake under the one immediately before it, so the rope runs clear.",
+    "image": "assets/images/knots/faking_a_rope_2.webp"
+   },
+   {
+    "text": "Carry on until the whole rope is faked down. It is now ready to pay out quickly.",
+    "image": "assets/images/knots/faking_a_rope_3.webp",
+    "model": "assets/models/knot3d_faking_a_rope.glb"
+   }
+  ]
+ },
+ {
+  "name": "Cheesing a Rope",
+  "level": 1,
+  "type": "Ropework",
+  "use": "A neat way to stow the end of a rope flat on the deck. It is for looks and tidiness: never cheese a rope that may have to run out or go through a block.",
+  "steps": [
+   {
+    "text": "Lay the end flat on the deck and turn the rope round it, clockwise, close against it.",
+    "image": "assets/images/knots/cheesing_a_rope_1.webp"
+   },
+   {
+    "text": "Keep going round in a flat spiral, each turn lying close against the last.",
+    "image": "assets/images/knots/cheesing_a_rope_2.webp"
+   },
+   {
+    "text": "Finish with the rope cheesed down in a tight flat spiral. Do not use this if the rope must run through a block.",
+    "image": "assets/images/knots/cheesing_a_rope_3.webp",
+    "model": "assets/models/knot3d_cheesing_a_rope.glb"
+   }
+  ]
+ },
+ {
+  "name": "Throwing a Heaving Line",
+  "level": 1,
+  "type": "Ropework",
+  "use": "A light line thrown to a ship or jetty so a heavier line (such as a berthing hawser) can be hauled across after it.",
+  "steps": [
+   {
+    "text": "A heaving line is about 30 m of 8 mm line. One end is whipped; the other is weighted with a heaving line knot or a monkey's fist.",
+    "image": "assets/images/knots/throwing_a_heaving_line_1.webp"
+   },
+   {
+    "text": "Wet the line and coil 22 to 24 m of it in small coils in your non-throwing hand. Hold the standing end between thumb and finger. Never tie it round your wrist.",
+    "image": "assets/images/knots/throwing_a_heaving_line_2.webp"
+   },
+   {
+    "text": "Take about a third of the coils, with the weighted end, into your throwing hand. Swing and throw with the arm straight, and let the rest of the coils run free from the other hand.",
+    "image": "assets/images/knots/throwing_a_heaving_line_3.webp",
+    "model": "assets/models/knot3d_throwing_a_heaving_line.glb",
+    "safety": [
+     "throw"
+    ]
+   }
+  ],
+  "safety": [
+   "throw"
+  ]
+ }
+]

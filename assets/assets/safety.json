@@ -1,0 +1,127 @@
+[
+  {
+    "title": "Golden rules for rope work",
+    "level": 1,
+    "rules": [
+      { "title": "Never stand under a load", "detail": "If it falls, it lands on you. Never stand under anything being hoisted or lowered." },
+      { "title": "Never stand in a bight", "detail": "If the rope takes the strain, the bight snaps shut and can throw you or trap your legs." },
+      { "title": "Never stand in a coil", "detail": "If the rope runs out, the coil tightens round your legs and can break ankles or drag you along." },
+      { "title": "Never straddle a rope", "detail": "Especially one under load. If it moves or parts, it whips up between your legs." },
+      { "title": "Stay out of the snap-back zone", "detail": "A rope under tension that parts will whip back along its line. Never stand in line with a loaded rope." },
+      { "title": "Always pay attention to running ropes", "detail": "A rope that suddenly runs or takes the strain can crush you against a bulkhead or drag you towards a block." },
+      { "title": "Never hold a heavy load with bare hands", "detail": "Always control a rope under heavy strain with a cleat, bollard or post. Rope burns will happen if you don't." },
+      { "title": "Keep your distance", "detail": "Stand at least 2 m from a bollard, capstan, drum or block, with 1 m between each person on the rope." },
+      { "title": "Watch out for surging", "detail": "Man-made fibre ropes can surge round capstans and bollards without warning when under tension." },
+      { "title": "Look out for chafe", "detail": "Rope rubbing on sharp edges loses strength. Spot it early and protect or replace the rope." },
+      { "title": "Wash your hands afterwards", "detail": "Always wash your hands after handling rope." }
+    ]
+  },
+  {
+    "title": "What to wear (and not wear)",
+    "level": 1,
+    "rules": [
+      { "title": "No rings, watches or bands", "detail": "They can catch on a rope or broken strand and pull the skin off your finger (degloving) or worse. Taping over a ring does not make it safe." },
+      { "title": "Safety helmets", "detail": "Wear a hard hat during rigging exercises and whenever loads are raised above head height." },
+      { "title": "Sensible clothing", "detail": "Wear clothing suitable for the activity, with nothing loose that could catch on ropes or equipment." },
+      { "title": "Gloves only when told", "detail": "Gloves can snag or get trapped in turns on a capstan or winch. Only wear them when the Officer in Charge says so, e.g. in very cold weather." }
+    ]
+  },
+  {
+    "title": "Working below loads and aloft",
+    "level": 1,
+    "rules": [
+      { "title": "Keep a good lookout aloft", "detail": "Stay alert to what is happening above you at all times." },
+      { "title": "Stand from under!", "detail": "The warning shout when something above is about to fall (also 'Under below!'). If you hear it, move clear immediately." },
+      { "title": "Secure your tools", "detail": "When working aloft or over the side, tie tools to yourself or a fitting with a lanyard so they can't fall on anyone." }
+    ]
+  },
+  {
+    "title": "Heaving lines",
+    "level": 1,
+    "rules": [
+      { "title": "Clear the area first", "detail": "Before throwing, check the area is clear and safe, and make sure it stays clear. A heaving line can hurt people or damage property." },
+      { "title": "Never tie it to your wrist", "detail": "Hold the standing end between thumb and finger. If it's tied on and the line is caught by a propeller or the other vessel, you go with it." },
+      { "title": "Never add weight", "detail": "Never put extra weights inside a monkey's fist or on the end of a heaving line." },
+      { "title": "Shout a warning", "detail": "Make sure the people you are throwing to know it's coming." }
+    ]
+  },
+  {
+    "title": "Knives and tools",
+    "level": 1,
+    "rules": [
+      { "title": "Unit knives only", "detail": "Seaman's knives are provided and controlled by staff for seamanship sessions only. Cadets must NEVER carry a knife outside these sessions - it is against the law." },
+      { "title": "A tool, not a weapon", "detail": "The blade should have a rounded end and be kept sharp. A blunt knife needs more force and slips more easily." },
+      { "title": "Always cut away from you", "detail": "And away from anyone else." },
+      { "title": "Put tools away", "detail": "Knives and tools are never left lying around. Store them correctly when not in use." },
+      { "title": "Use them, don't abuse them", "detail": "Shackle keys, fids, marline spikes and blocks can all cause injury if used wrongly. Use the right tool for the job." }
+    ]
+  },
+  {
+    "title": "Safety orders",
+    "level": 1,
+    "rules": [
+      { "title": "STOP", "detail": "Anyone can call it at any time if they see a safety problem. Everyone stops what they are doing IMMEDIATELY and waits for instructions." },
+      { "title": "Avast", "detail": "Stop what you are doing, in a controlled way. Not the same as STOP." },
+      { "title": "Listen for orders", "detail": "Only act on orders from the person in charge of the evolution, and stay quiet so orders can be heard." }
+    ]
+  },
+  {
+    "title": "Keep the area safe",
+    "level": 1,
+    "rules": [
+      { "title": "Check before you start", "detail": "Look at the area before an activity and remove anything that could cause a trip, slip or fall." },
+      { "title": "Clear up as you go", "detail": "Coil or fake ropes and put equipment away. Loose rope on deck is a trip hazard." },
+      { "title": "Don't mix ropes on one fitting", "detail": "Never turn up wire rope and cordage, or ropes of different strengths, on the same bollard or cleat." }
+    ]
+  },
+  {
+    "title": "Lifting equipment",
+    "level": 2,
+    "rules": [
+      { "title": "Check the SWL", "detail": "The Safe Working Load is stamped on blocks, shackles and hooks. Never exceed it." },
+      { "title": "Check it's in date", "detail": "Lifting equipment must be in date for testing. Look for the test date before use." },
+      { "title": "Inspect before and after use", "detail": "Check for sharp edges, burrs, cracks and wear. Report anything damaged and don't use it." },
+      { "title": "Mouse it", "detail": "Screw shackle pins and open hooks must be moused so they can't come undone." },
+      { "title": "Hooks are weaker", "detail": "A hook is much weaker than a shackle of the same size. Lifting hooks must have a safety catch." },
+      { "title": "Knots weaken rope", "detail": "A knot reduces a rope's strength by 40-60%. A splice only by about 10%." }
+    ]
+  },
+  {
+    "title": "Splicing and canvas work",
+    "level": 2,
+    "rules": [
+      { "title": "Always wear a palm", "detail": "When sewing canvas or whipping with palm and needle." },
+      { "title": "Push the needle away from you", "detail": "Never towards your body or your other hand." },
+      { "title": "Fids and marline spikes", "detail": "They are pointed - work away from your hands and body to avoid puncture wounds." },
+      { "title": "Hot knife", "detail": "Can cause burns, electric shock or fire. Only use it under supervision and switch it off and put it somewhere safe after use." },
+      { "title": "Cut away from you", "detail": "When using a knife on canvas or yarn, always cut away from yourself and others." },
+      { "title": "Keep fingers away from blades", "detail": "Trimming knives and shears are very sharp." },
+      { "title": "Take care with punches and dies", "detail": "Keep your fingers clear when hitting punches, dies and wad punches." },
+      { "title": "Adjust your palm", "detail": "It should fit snugly but not too tight." },
+      { "title": "Use the right tool for the job", "detail": "Only use each tool for the purpose it is made for." },
+      { "title": "Wash your hands afterwards", "detail": "After working with canvas, twine and treated cordage." }
+    ]
+  },
+  {
+    "title": "Rigging evolutions",
+    "level": 2,
+    "rules": [
+      { "title": "Always supervised", "detail": "Rigging must be supervised by a member of staff and rigged as laid down in BR67 and the Seamanship Manual." },
+      { "title": "Flat, checked ground", "detail": "Rig on a flat, level area that has been inspected first." },
+      { "title": "Keep clear of swept areas", "detail": "Anyone not taking part stays well clear of the area spars could swing through or where equipment could fall." },
+      { "title": "Lift safely", "detail": "Spars and blocks are heavy. Use correct manual handling, get help, and warm up before heavy work." },
+      { "title": "Helmets on", "detail": "Wear safety helmets throughout a rigging evolution." }
+    ]
+  },
+  {
+    "title": "Taking charge of an evolution",
+    "level": 3,
+    "rules": [
+      { "title": "Inspect all equipment", "detail": "Check every item is serviceable and in date before you start." },
+      { "title": "Brief your team", "detail": "Make sure everyone knows exactly what they will be doing and which orders you will use." },
+      { "title": "Give a clear safety brief", "detail": "Cover the hazards, where to stand, PPE, and that anyone can call STOP." },
+      { "title": "Know your factors of safety", "detail": "For rope in the Royal Navy: lifts and hoists 12, running rigging and slings 8, other purposes 6." },
+      { "title": "Stay in control", "detail": "Position yourself where you can see the whole evolution and be heard clearly." }
+    ]
+  }
+]

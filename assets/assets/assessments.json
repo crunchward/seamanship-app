@@ -1,0 +1,446 @@
+[
+  {
+    "level": 1,
+    "title": "Basic / Core Seamanship",
+    "source": "Basic / Core Seamanship Qualification Assessment",
+    "sections": [
+      {
+        "title": "Bends and hitches: tie them and know their uses",
+        "items": [
+          {
+            "text": "Figure of eight",
+            "knot": "Figure of Eight"
+          },
+          {
+            "text": "Reef knot",
+            "knot": "Reef Knot"
+          },
+          {
+            "text": "Clove hitch",
+            "knot": "Clove Hitch"
+          },
+          {
+            "text": "Bowline",
+            "knot": "Bowline"
+          },
+          {
+            "text": "Sheet bend",
+            "knot": "Sheet Bend"
+          },
+          {
+            "text": "Double sheet bend",
+            "knot": "Double Sheet Bend"
+          },
+          {
+            "text": "Round turn and two half hitches",
+            "knot": "Round Turn and Two Half Hitches"
+          },
+          {
+            "text": "Fisherman's bend",
+            "knot": "Fisherman's Bend"
+          },
+          {
+            "text": "Rolling hitch (left and right)",
+            "knot": "Rolling Hitch"
+          },
+          {
+            "text": "Timber hitch",
+            "knot": "Timber Hitch"
+          },
+          {
+            "text": "Heaving line knot",
+            "knot": "Heaving Line Knot"
+          }
+        ]
+      },
+      {
+        "title": "Knowledge",
+        "items": [
+          {
+            "text": "Parts of a ship",
+            "link": "diagrams"
+          },
+          {
+            "text": "General sea terms",
+            "link": "terms"
+          },
+          {
+            "text": "Relative bearings",
+            "link": "diagrams"
+          },
+          {
+            "text": "Mooring lines",
+            "link": "terms"
+          }
+        ]
+      },
+      {
+        "title": "General ropework",
+        "items": [
+          {
+            "text": "Safe use of ropes and working on deck",
+            "link": "safety"
+          },
+          {
+            "text": "Coil, fake, cheese and belay a rope",
+            "knots": ["Coiling Down a Rope", "Faking a Rope", "Cheesing a Rope", "Belaying to a Staghorn"]
+          },
+          {
+            "text": "Make up and throw a heaving line",
+            "knot": "Throwing a Heaving Line"
+          },
+          {
+            "text": "The different types of rope and how they are made",
+            "link": "terms"
+          }
+        ]
+      },
+      {
+        "title": "Blocks and tackles",
+        "items": [
+          {
+            "text": "The parts, uses and rigging of blocks and tackles",
+            "link": "rigging"
+          },
+          {
+            "text": "Explain rigging to advantage and disadvantage",
+            "link": "rigging"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "title": "Intermediate Seamanship",
+    "source": "Cadet Intermediate Course Assessment",
+    "sections": [
+      {
+        "title": "Test piece",
+        "items": [
+          {
+            "text": "Soft eye splice (NFC, hawser-laid), finished with tapering",
+            "knot": "Soft Eye Splice"
+          },
+          {
+            "text": "Short splice (NFC, hawser-laid), finished with dogging",
+            "knot": "Short Splice"
+          },
+          {
+            "text": "Common whipping (version 1)",
+            "knot": "Common Whipping"
+          },
+          {
+            "text": "Common whipping (version 2)",
+            "knot": "Common Whipping (Version 2)"
+          },
+          {
+            "text": "West Country whipping",
+            "knot": "West Country Whipping"
+          },
+          {
+            "text": "Sailmaker's whipping",
+            "knot": "Sailmaker's Whipping"
+          }
+        ]
+      },
+      {
+        "title": "Bends and hitches: tie them and describe their uses",
+        "items": [
+          {
+            "text": "Figure of 8",
+            "knot": "Figure of Eight"
+          },
+          {
+            "text": "Reef knot",
+            "knot": "Reef Knot"
+          },
+          {
+            "text": "Round turn and two half hitches",
+            "knot": "Round Turn and Two Half Hitches"
+          },
+          {
+            "text": "Sheet bend",
+            "knot": "Sheet Bend"
+          },
+          {
+            "text": "Fisherman's bend",
+            "knot": "Fisherman's Bend"
+          },
+          {
+            "text": "Bowline",
+            "knot": "Bowline"
+          },
+          {
+            "text": "Bowline on the bight",
+            "knot": "Bowline on the Bight"
+          },
+          {
+            "text": "Running bowline",
+            "knot": "Running Bowline"
+          },
+          {
+            "text": "Clove hitch",
+            "knot": "Clove Hitch"
+          },
+          {
+            "text": "Rolling hitch",
+            "knot": "Rolling Hitch"
+          },
+          {
+            "text": "Timber hitch",
+            "knot": "Timber Hitch"
+          },
+          {
+            "text": "Marline hitch",
+            "knot": "Marling Hitch"
+          },
+          {
+            "text": "Constrictor knot",
+            "knot": "Constrictor Knot"
+          },
+          {
+            "text": "Wagoner's hitch",
+            "knot": "Lorry Driver's (Waggoner's) Hitch"
+          }
+        ]
+      },
+      {
+        "title": "Rope work",
+        "items": [
+          {
+            "text": "Monkey's fist",
+            "knot": "Monkey's Fist"
+          },
+          {
+            "text": "Diagonal lashing",
+            "knot": "Diagonal Lashing"
+          },
+          {
+            "text": "Square lashing",
+            "knot": "Square Lashing"
+          },
+          {
+            "text": "Head lashing of a gyn",
+            "knot": "Gyn Head Lashing"
+          },
+          {
+            "text": "Head lashing of sheers",
+            "knot": "Sheer Legs Head Lashing"
+          },
+          {
+            "text": "Throw a heaving line",
+            "knot": "Throwing a Heaving Line"
+          },
+          {
+            "text": "Heaving line knot",
+            "knot": "Heaving Line Knot"
+          },
+          {
+            "text": "Make a rope grommet",
+            "knot": "Rope Grommet"
+          }
+        ]
+      },
+      {
+        "title": "General rigging",
+        "items": [
+          {
+            "text": "Identify the different types of blocks",
+            "link": "rigging"
+          },
+          {
+            "text": "Identify the different types of purchases and tackles",
+            "link": "rigging"
+          },
+          {
+            "text": "Mouse a hook with twine",
+            "knot": "Mousing a Hook"
+          },
+          {
+            "text": "Rig a tackle as instructed",
+            "link": "rigging"
+          },
+          {
+            "text": "Identify advantage and disadvantage",
+            "link": "rigging"
+          }
+        ]
+      },
+      {
+        "title": "Sail making",
+        "items": [
+          {
+            "text": "The required stitches on your test piece, using a sailmaker's palm and needle",
+            "knots": ["Flat Seam", "Round Seam", "Sailmaker's Darn", "Tabling", "Patching", "Palm and Needle Whipping"]
+          }
+        ]
+      },
+      {
+        "title": "Rigging evolutions: take part in one or more",
+        "items": [
+          {
+            "text": "Rigging a gyn",
+            "link": "rigging"
+          },
+          {
+            "text": "Rigging a set of sheer legs",
+            "link": "rigging"
+          },
+          {
+            "text": "Rigging a standing derrick",
+            "link": "rigging"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "title": "Advanced Seamanship",
+    "source": "Advanced Seamanship Qualification Assessment",
+    "sections": [
+      {
+        "title": "Rigging: plan and carry out",
+        "items": [
+          {
+            "text": "Standing derrick",
+            "link": "rigging"
+          },
+          {
+            "text": "Swinging derrick",
+            "link": "rigging"
+          },
+          {
+            "text": "Sheer legs",
+            "knot": "Sheer Legs Head Lashing"
+          },
+          {
+            "text": "Gyn",
+            "knot": "Gyn Head Lashing"
+          },
+          {
+            "text": "Take the lead in a rigging evolution, using the correct seamanship orders",
+            "link": "terms"
+          }
+        ]
+      },
+      {
+        "title": "Splicing and whipping",
+        "items": [
+          {
+            "text": "Soft eye splice (MMFC, hawser-laid)",
+            "knot": "Soft Eye Splice"
+          },
+          {
+            "text": "Short splice: make a common strop (hawser-laid)",
+            "knot": "Common Strop"
+          },
+          {
+            "text": "Dogging",
+            "knot": "Dogging"
+          },
+          {
+            "text": "Hard eye splice",
+            "knot": "Hard Eye Splice"
+          },
+          {
+            "text": "Back splice",
+            "knot": "Back Splice"
+          },
+          {
+            "text": "Palm and needle whipping",
+            "knot": "Palm and Needle Whipping"
+          }
+        ]
+      },
+      {
+        "title": "General ropework",
+        "items": [
+          {
+            "text": "Types and construction of MMFC",
+            "link": "terms"
+          },
+          {
+            "text": "Mouse a hook (wire)",
+            "knot": "Mousing a Hook"
+          },
+          {
+            "text": "Mouse a shackle (wire)",
+            "knot": "Mousing a Shackle"
+          },
+          {
+            "text": "Mechanical advantage and velocity ratio",
+            "link": "rigging"
+          }
+        ]
+      },
+      {
+        "title": "Canvas work",
+        "items": [
+          {
+            "text": "Make a practical item in canvas"
+          },
+          {
+            "text": "Grommet eyelets (tap and die)",
+            "knot": "Grommet Eyelet (Tap and Die)"
+          }
+        ]
+      },
+      {
+        "title": "Decorative ropework: five chosen by your instructor",
+        "items": [
+          {
+            "text": "Wall and crown",
+            "knot": "Wall and Crown"
+          },
+          {
+            "text": "Crown and wall",
+            "knot": "Crown and Wall"
+          },
+          {
+            "text": "Turk's head",
+            "knot": "Turk's Head"
+          },
+          {
+            "text": "Single strand Turk's head",
+            "knot": "Single Strand Turk's Head"
+          },
+          {
+            "text": "Masthead jury knot",
+            "knot": "Masthead Jury Knot"
+          },
+          {
+            "text": "Running Turk's head",
+            "knot": "Running Turk's Head"
+          },
+          {
+            "text": "Chain shortening",
+            "knot": "Chain Shortening"
+          },
+          {
+            "text": "Cockscombing",
+            "knot": "Cockscombing"
+          },
+          {
+            "text": "Sennits",
+            "knot": "Sennits"
+          },
+          {
+            "text": "Carrick mat",
+            "knot": "Carrick Mat"
+          }
+        ]
+      },
+      {
+        "title": "Bends and hitches",
+        "items": [
+          {
+            "text": "Tie and explain the use of all the required bends and hitches",
+            "knots": ["Round Turn and Two Half Hitches", "Clove Hitch", "Rolling Hitch", "Timber Hitch", "Constrictor Knot", "Lorry Driver's (Waggoner's) Hitch", "Marling Hitch", "Sheet Bend", "Double Sheet Bend", "Fisherman's Bend", "Hunter's Bend"]
+          }
+        ]
+      }
+    ]
+  }
+]
