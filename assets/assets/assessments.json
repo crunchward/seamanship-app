@@ -209,10 +209,6 @@
         "title": "Rope work",
         "items": [
           {
-            "text": "Monkey's fist",
-            "knot": "Monkey's Fist"
-          },
-          {
             "text": "Diagonal lashing",
             "knot": "Diagonal Lashing"
           },
@@ -372,6 +368,10 @@
           {
             "text": "Mechanical advantage and velocity ratio",
             "link": "rigging"
+          },
+          {
+            "text": "Monkey's fist",
+            "knot": "Monkey's Fist"
           }
         ]
       },
