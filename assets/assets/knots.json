@@ -625,6 +625,45 @@
   ]
  },
  {
+  "name": "American Whipping",
+  "level": 2,
+  "type": "Whipping",
+  "use": "Stops the end of a rope fraying. Like a common whipping, but the two ends are secured together with a reef knot.",
+  "steps": [
+   {
+    "text": "Lay the end of the twine along the rope, pointing towards the rope's end. Leave it long enough to tie a reef knot later.",
+    "image": "assets/images/knots/american_whipping_1.webp"
+   },
+   {
+    "text": "Pass turns of twine over it, against the lay, working towards the end of the rope. Haul each turn taut. Stop when half the turns are on.",
+    "image": "assets/images/knots/american_whipping_2.webp"
+   },
+   {
+    "text": "Leave the first end out clear between the first and second half of the turns. Lay the twine back along the rope and pass the remaining turns over it, taking the bight over the rope's end each time.",
+    "image": "assets/images/knots/american_whipping_3.webp"
+   },
+   {
+    "text": "When the bight gets too small, haul the second end through until taut. Both ends now come out in the middle of the whipping.",
+    "image": "assets/images/knots/american_whipping_4.webp"
+   },
+   {
+    "text": "Secure the two ends together with a reef knot.",
+    "image": "assets/images/knots/american_whipping_5.webp"
+   },
+   {
+    "text": "Cut off the ends neatly.",
+    "image": "assets/images/knots/american_whipping_6.webp",
+    "model": "assets/models/knot3d_american_whipping.glb",
+    "safety": [
+     "knife"
+    ]
+   }
+  ],
+  "safety": [
+   "knife"
+  ]
+ },
+ {
   "name": "Soft Eye Splice",
   "level": 2,
   "type": "Splice",
@@ -1146,6 +1185,51 @@
   ],
   "safety": [
    "knife"
+  ]
+ },
+ {
+  "name": "Soft Eye Splice (Plaited Rope)",
+  "level": 3,
+  "type": "Splice",
+  "use": "Making a permanent eye in the end of 8-strand plaited (multi-plait) rope.",
+  "steps": [
+   {
+    "text": "Count ten pics (knuckles) from the end of the rope and mark it. Form the eye to the size you want and seize the two parts together at the mark with small twine.",
+    "image": "assets/images/knots/plaited_eye_splice_1.webp"
+   },
+   {
+    "text": "Unbraid the tail back to the seizing. Marry the strands into four pairs: two pairs of Z (right-laid) strands and two pairs of S (left-laid) strands. Tape the end of each pair and cut through the tape for a clean end.",
+    "image": "assets/images/knots/plaited_eye_splice_2.webp"
+   },
+   {
+    "text": "Using a Swedish fid, tuck one Z pair under the nearest S pair of the standing part, so that it lies alongside a Z pair, running away from the eye.",
+    "image": "assets/images/knots/plaited_eye_splice_3.webp"
+   },
+   {
+    "text": "Tuck the other Z pair the same way, under the next S pair, so that it lies alongside the other Z pair.",
+    "image": "assets/images/knots/plaited_eye_splice_4.webp"
+   },
+   {
+    "text": "Turn the eye over. Tuck each S pair under the nearest Z pair, so that it lies alongside an S pair. Every pair has now been tucked once.",
+    "image": "assets/images/knots/plaited_eye_splice_5.webp"
+   },
+   {
+    "text": "Divide each pair and tuck the strands singly, each following a strand of the same lay in the standing part (S with S, Z with Z). Make four more tucks, giving five in all.",
+    "image": "assets/images/knots/plaited_eye_splice_6.webp"
+   },
+   {
+    "text": "Dog the ends: marry neighbouring ends, tape them, then cut through the tape and heat-seal the ends.",
+    "image": "assets/images/knots/plaited_eye_splice_7.webp",
+    "model": "assets/models/knot3d_plaited_eye_splice.glb",
+    "safety": [
+     "knife",
+     "heat"
+    ]
+   }
+  ],
+  "safety": [
+   "knife",
+   "heat"
   ]
  },
  {

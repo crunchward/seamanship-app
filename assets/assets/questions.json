@@ -2529,5 +2529,65 @@
       "The purchase"
     ],
     "answer": 0
+  },
+  {
+    "level": 3,
+    "topic": "Rope & cordage",
+    "question": "Which MMFC is generally used for life-saving equipment, because it is light, floats and is not affected by UV or weather?",
+    "options": [
+      "Polypropylene",
+      "Polyethylene",
+      "Polyamide (nylon)",
+      "Polyester"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Canvas work",
+    "question": "When sewing canvas by hand, roughly how many stitches should there be per 2.5 cm?",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "7"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Rope & cordage",
+    "question": "Which is the strongest of the NFC ropes?",
+    "options": [
+      "Manila",
+      "Coir",
+      "Hemp",
+      "Sisal"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 3,
+    "topic": "Whipping",
+    "question": "Which other whipping is there to go with the common, West Country and sailmaker's whippings?",
+    "options": [
+      "Hand and needle",
+      "Palm and needle",
+      "Hand and sewing",
+      "Palm and sewing"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Knots",
+    "question": "Which decorative knot is typically used for woggles and can be tied round cylindrical objects?",
+    "options": [
+      "Sennits",
+      "Wall and crown knot",
+      "Turk's head knot",
+      "Cockscombing"
+    ],
+    "answer": 2
   }
 ]
