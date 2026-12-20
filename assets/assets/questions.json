@@ -1,0 +1,2593 @@
+[
+  {
+    "level": 1,
+    "topic": "Parts of a ship",
+    "question": "Facing forward, what is the left-hand side of a ship called?",
+    "options": [
+      "Starboard",
+      "Port",
+      "Aft",
+      "Abeam"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Parts of a ship",
+    "question": "Facing forward, what is the right-hand side of a ship called?",
+    "options": [
+      "Port",
+      "Larboard",
+      "Starboard",
+      "Quarter"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Parts of a ship",
+    "question": "What is the very front of a ship called?",
+    "options": [
+      "Stem",
+      "Stern",
+      "Transom",
+      "Quarter"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Parts of a ship",
+    "question": "What is the curved surface of the hull either side of the stern called?",
+    "options": [
+      "Bow",
+      "Beam",
+      "Waist",
+      "Quarter"
+    ],
+    "answer": 3
+  },
+  {
+    "level": 1,
+    "topic": "Parts of a ship",
+    "question": "What is the flat part of the stern called?",
+    "options": [
+      "Transom",
+      "Forefoot",
+      "Flare",
+      "Camber"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Parts of a ship",
+    "question": "What is the greatest width of a ship called?",
+    "options": [
+      "Draught",
+      "Beam",
+      "Freeboard",
+      "Breadth line"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Parts of a ship",
+    "question": "The depth of the hull below the waterline is the...",
+    "options": [
+      "Freeboard",
+      "Keel",
+      "Draught",
+      "Bilge"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Parts of a ship",
+    "question": "The height of the hull between the waterline and the upper deck is the...",
+    "options": [
+      "Freeboard",
+      "Draught",
+      "Tumblehome",
+      "Superstructure"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Parts of a ship",
+    "question": "What is the 'spine' of the ship, running along the bottom on the centre line?",
+    "options": [
+      "Bilge keel",
+      "Keel",
+      "Forefoot",
+      "Stem"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Parts of a ship",
+    "question": "The fore part of the upper deck, above the bow, is the...",
+    "options": [
+      "Quarterdeck",
+      "Waist",
+      "Bridge",
+      "Fo'c'sle"
+    ],
+    "answer": 3
+  },
+  {
+    "level": 1,
+    "topic": "Parts of a ship",
+    "question": "The part of the upper deck between the fo'c'sle and the quarterdeck is the...",
+    "options": [
+      "Waist",
+      "Flat",
+      "Amidships",
+      "Brow"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Parts of a ship",
+    "question": "Something running directly across the ship from side to side is...",
+    "options": [
+      "Fore and aft",
+      "Abeam",
+      "Athwartships",
+      "Inboard"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Parts of a ship",
+    "question": "What does a bilge keel do?",
+    "options": [
+      "Holds the rudder",
+      "Helps stop the ship rolling",
+      "Stores fuel",
+      "Lets water run off the deck"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Parts of a ship",
+    "question": "Why does a deck have camber?",
+    "options": [
+      "To make it stronger",
+      "To look smart",
+      "To let water run off",
+      "To stop the ship rolling"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Sea terms",
+    "question": "What is a bulkhead?",
+    "options": [
+      "A ceiling",
+      "A wall inside the ship",
+      "An opening in the deck",
+      "A door in the hull"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Sea terms",
+    "question": "What is a deckhead?",
+    "options": [
+      "A ceiling",
+      "The top deck",
+      "The captain's cabin",
+      "A floor"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Sea terms",
+    "question": "What is the platform between ship and shore that you walk across to board called?",
+    "options": [
+      "Gangway",
+      "Bulwark",
+      "Brow",
+      "Gang-plank"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Sea terms",
+    "question": "What are the heads?",
+    "options": [
+      "The officers",
+      "The bows",
+      "The ship's toilets",
+      "The mast tops"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Sea terms",
+    "question": "What is the galley?",
+    "options": [
+      "The ship's kitchen",
+      "The dining room",
+      "A rowing boat",
+      "The engine room"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Sea terms",
+    "question": "Which term means a vessel has broken away from its moorings - and also means being late?",
+    "options": [
+      "Awash",
+      "Adrift",
+      "Ashore",
+      "Abeam"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Sea terms",
+    "question": "'Shipshape and Bristol fashion' means...",
+    "options": [
+      "Ready to sail",
+      "Clean, tidy and seamanlike",
+      "Fully loaded",
+      "Painted"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Ship movement",
+    "question": "A ship that is not anchored, not made fast to the shore or a buoy and not aground is...",
+    "options": [
+      "Adrift",
+      "Under way",
+      "Making leeway",
+      "Hove to"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Ship movement",
+    "question": "When a ship has enough speed for the rudder to work, it has...",
+    "options": [
+      "Headway",
+      "Leeway",
+      "Steerageway",
+      "Sternway"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Ship movement",
+    "question": "The sheltered side of a ship, away from the wind, is the...",
+    "options": [
+      "Lee side",
+      "Weather side",
+      "Windward side",
+      "Off side"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Bearings",
+    "question": "Facing forward on the bridge, an object 90 degrees to your right is on the...",
+    "options": [
+      "Starboard bow",
+      "Port beam",
+      "Starboard quarter",
+      "Starboard beam"
+    ],
+    "answer": 3
+  },
+  {
+    "level": 1,
+    "topic": "Bearings",
+    "question": "Midway between ahead and abeam is called...",
+    "options": [
+      "On the bow",
+      "On the quarter",
+      "Fine ahead",
+      "Broad"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Bearings",
+    "question": "What is the relative bearing Red 45 the same as?",
+    "options": [
+      "Starboard bow",
+      "Port bow",
+      "Port quarter",
+      "Port beam"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Bearings",
+    "question": "What is the relative bearing Green 135 the same as?",
+    "options": [
+      "Starboard bow",
+      "Starboard beam",
+      "Starboard quarter",
+      "Port quarter"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Bearings",
+    "question": "How is a compass bearing of East written?",
+    "options": [
+      "90",
+      "E90",
+      "090",
+      "Green 90"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Mooring lines",
+    "question": "Which mooring lines stop a ship moving too far athwartships (off the jetty)?",
+    "options": [
+      "Springs",
+      "Breast lines",
+      "Head rope",
+      "Stern rope"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Mooring lines",
+    "question": "Which mooring lines stop a ship surging forward and aft along the jetty?",
+    "options": [
+      "Springs",
+      "Breast lines",
+      "Stoppers",
+      "Bollards"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Knots",
+    "question": "What is a bend used for?",
+    "options": [
+      "Stopping a rope fraying",
+      "Temporarily joining two ropes",
+      "Securing a rope to a post",
+      "Weighting a heaving line"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Knots",
+    "question": "What is a hitch used for?",
+    "options": [
+      "Joining two ropes",
+      "Securing a rope to a spar, ring or post",
+      "Making a loop",
+      "Finishing a splice"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Knots",
+    "question": "Which knot is used to stop a rope unreeving through a block?",
+    "options": [
+      "Reef knot",
+      "Figure of eight",
+      "Clove hitch",
+      "Bowline"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Knots",
+    "question": "Which knot should only be used to join ropes of EQUAL thickness?",
+    "options": [
+      "Sheet bend",
+      "Fisherman's bend",
+      "Reef knot",
+      "Rolling hitch"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Knots",
+    "question": "Which knot would you use to join two ropes of different thickness?",
+    "options": [
+      "Reef knot",
+      "Timber hitch",
+      "Sheet bend",
+      "Clove hitch"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Knots",
+    "question": "Which knot is best for securing a rope to a boat's anchor?",
+    "options": [
+      "Fisherman's bend",
+      "Reef knot",
+      "Clove hitch",
+      "Sheet bend"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Knots",
+    "question": "Which hitch would you use to hold together irregular objects such as a bundle of spars?",
+    "options": [
+      "Rolling hitch",
+      "Timber hitch",
+      "Clove hitch",
+      "Half hitch"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Knots",
+    "question": "Which knot makes a fixed loop that will not slip or jam?",
+    "options": [
+      "Bowline",
+      "Running bowline",
+      "Clove hitch",
+      "Reef knot"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Knots",
+    "question": "Which hitch would you use when the pull will be along a spar or another rope?",
+    "options": [
+      "Clove hitch",
+      "Timber hitch",
+      "Rolling hitch",
+      "Round turn and two half hitches"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Knots",
+    "question": "By how much does tying a knot reduce a rope's strength?",
+    "options": [
+      "About 10%",
+      "40-60%",
+      "75-90%",
+      "It doesn't"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "To make sure a rope runs out smoothly with less chance of snarling, you should...",
+    "options": [
+      "Cheese it",
+      "Fake it",
+      "Coil it tightly",
+      "Belay it"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "When should you NOT cheese down a rope?",
+    "options": [
+      "When it's wet",
+      "When it must run out quickly",
+      "When it's new",
+      "When it's made of NFC"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "Why shouldn't you finish belaying to a cleat with a half hitch?",
+    "options": [
+      "It looks untidy",
+      "It may jam so the rope can't be cast off quickly",
+      "It weakens the cleat",
+      "It's against the lay"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "When throwing a heaving line, where should the standing end be?",
+    "options": [
+      "Tied round your wrist",
+      "Held between thumb and finger of your non-throwing hand",
+      "Tied to the guardrail",
+      "Under your foot"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "Right-hand laid rope should be coiled down...",
+    "options": [
+      "Right-handed (clockwise)",
+      "Left-handed (anticlockwise)",
+      "Either way",
+      "In figures of eight"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Safety",
+    "question": "Where should you stand near a rope under heavy tension?",
+    "options": [
+      "Close by, ready to release it",
+      "Behind someone else",
+      "Out of the snap-back zone",
+      "Anywhere, facing away"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Safety",
+    "question": "How far should the first person on a rope be from a bollard, drum or capstan?",
+    "options": [
+      "At least 0.5 m",
+      "At least 1 m",
+      "At least 2 m",
+      "At least 5 m"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Safety",
+    "question": "Why should you never wear rings when working with ropes?",
+    "options": [
+      "They get scratched",
+      "They can snag and cause serious injury",
+      "They are not uniform",
+      "They damage the rope"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Safety",
+    "question": "What is the warning cry if something is about to fall from above?",
+    "options": [
+      "Look out!",
+      "Avast!",
+      "Stand from under!",
+      "Belay!"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Safety",
+    "question": "Why should you never stand in a bight of rope?",
+    "options": [
+      "It damages the rope",
+      "If it takes the strain it can snap shut and throw or trap you",
+      "It's untidy",
+      "It makes the rope kink"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Safety",
+    "question": "Why should you never stand in a coil of rope?",
+    "options": [
+      "It may run out and tighten round your legs",
+      "It gets the rope dirty",
+      "It ruins the coil",
+      "You might trip"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Safety",
+    "question": "How should you control a rope under heavy strain?",
+    "options": [
+      "Grip it tightly with both hands",
+      "Wrap it round your arm",
+      "Use a cleat, bollard or post",
+      "Wear gloves"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Safety",
+    "question": "When should you wear a safety helmet?",
+    "options": [
+      "Only on board ship",
+      "During rigging and when loads are raised above head height",
+      "Only in bad weather",
+      "Never"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Safety",
+    "question": "When working aloft, how should tools be carried?",
+    "options": [
+      "In your pocket",
+      "Secured with a lanyard",
+      "Passed up by hand when needed",
+      "In your teeth"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Safety",
+    "question": "Before throwing a heaving line, you should...",
+    "options": [
+      "Tie it to your wrist",
+      "Add a weight to the end",
+      "Check the area is clear and safe",
+      "Throw it as hard as possible"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Safety",
+    "question": "When can a cadet carry a seaman's knife?",
+    "options": [
+      "Any time on unit premises",
+      "Only during seamanship sessions, with a knife issued by staff",
+      "On the way to and from the unit",
+      "Whenever they are in uniform"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Safety",
+    "question": "What happens when someone shouts STOP?",
+    "options": [
+      "Carry on carefully",
+      "Everyone stops immediately and waits for instructions",
+      "Only the person hauling stops",
+      "Finish the task quickly"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Safety",
+    "question": "Why must you never turn up wire rope and cordage on the same cleat?",
+    "options": [
+      "It's untidy",
+      "They have different strengths and can damage each other",
+      "The cleat is too small",
+      "It's against uniform rules"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Safety",
+    "question": "Before using a block for lifting, what must you check?",
+    "options": [
+      "Its colour",
+      "Its SWL and that it is in date for testing",
+      "How old it is",
+      "Who used it last"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Safety",
+    "question": "Why must a screw shackle pin be moused?",
+    "options": [
+      "To make it look smart",
+      "So it can't come undone",
+      "To make it stronger",
+      "To mark its SWL"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Safety",
+    "question": "Which piece of safety equipment must you wear when sewing canvas with a needle?",
+    "options": [
+      "Gloves",
+      "A palm",
+      "Goggles",
+      "A helmet"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Safety",
+    "question": "Who should be inside the swept area during a rigging evolution?",
+    "options": [
+      "Spectators",
+      "Only those taking part",
+      "Everyone",
+      "Nobody, not even the team"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Safety",
+    "question": "What factor of safety is used for rope in lifts and hoists?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "answer": 3
+  },
+  {
+    "level": 3,
+    "topic": "Safety",
+    "question": "What factor of safety is used for running rigging and slings?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Rope & cordage",
+    "question": "Which of these is NOT a natural fibre cordage?",
+    "options": [
+      "Manila",
+      "Sisal",
+      "Polyester",
+      "Coir"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Rope & cordage",
+    "question": "What colour is new manila rope?",
+    "options": [
+      "Pale straw",
+      "Deep golden-brown",
+      "White",
+      "Orange"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Rope & cordage",
+    "question": "What colour is new sisal rope?",
+    "options": [
+      "Pale straw",
+      "Deep golden-brown",
+      "Grey",
+      "Green"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Rope & cordage",
+    "question": "Which natural fibre is whipping and sailmaker's twine made from?",
+    "options": [
+      "Sisal",
+      "Coir",
+      "Hemp",
+      "Manila"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Rope & cordage",
+    "question": "In a hawser-laid rope, strands are twisted...",
+    "options": [
+      "Left-handed",
+      "Right-handed",
+      "Both ways",
+      "Not at all - they are braided"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Rope & cordage",
+    "question": "Which is a sign of rot in natural fibre rope?",
+    "options": [
+      "Shiny surface",
+      "Powdery fibres that pluck out easily",
+      "Stiffness when cold",
+      "Hairy surface"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Rope & cordage",
+    "question": "Why should mooring ropes be inspected regularly?",
+    "options": [
+      "Because you're told to",
+      "To look seamanlike",
+      "To check for damage and wear",
+      "To count them"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "What does SRBF stand for?",
+    "options": [
+      "Steel Reinforced Block Frame",
+      "Synthetic Resin Bonded Fibre",
+      "Strong Robust Bonded Fibre",
+      "Single Rope Block Fitting"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "What is the grooved wheel inside a block called?",
+    "options": [
+      "Sheave",
+      "Swallow",
+      "Cheek",
+      "Becket"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "Where is the standing part of the fall made fast on a block?",
+    "options": [
+      "The crown",
+      "The swallow",
+      "The becket",
+      "The pin"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "How do you know the safe working load of a block?",
+    "options": [
+      "By its size",
+      "It is stamped on the block",
+      "By the rope used",
+      "All blocks are the same"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "A single whip (one single block) gives what mechanical advantage?",
+    "options": [
+      "None - it only changes the direction of pull",
+      "Double",
+      "Triple",
+      "Half"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "A luff, jigger and handy billy all consist of...",
+    "options": [
+      "Two single blocks",
+      "Two double blocks",
+      "A double and a single block",
+      "Two treble blocks"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "A tackle is 'rigged to advantage' when the hauling part comes from the...",
+    "options": [
+      "Standing block",
+      "Moving block",
+      "Snatch block",
+      "Becket"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "Which is NOT a purpose of a block and tackle?",
+    "options": [
+      "Change the direction of pull",
+      "Reduce the effort needed to lift",
+      "Let more people pull together",
+      "Keep a traditional skill alive"
+    ],
+    "answer": 3
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "What is the side of a block called?",
+    "options": [
+      "Crown",
+      "Cheek",
+      "Swallow",
+      "Tail"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "What is the gap between the sheave and the crown called?",
+    "options": [
+      "Swallow",
+      "Becket",
+      "Jaw",
+      "Clear"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "What is the very top of a block called?",
+    "options": [
+      "Head",
+      "Tail",
+      "Crown",
+      "Tally plate"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "What does the sheave turn on?",
+    "options": [
+      "The becket",
+      "The pin",
+      "The binding",
+      "The swallow"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Seamanship orders",
+    "question": "Which order means stop heaving or hauling in a controlled manner?",
+    "options": [
+      "Belay",
+      "Avast",
+      "Adrift",
+      "Ahoy"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Seamanship orders",
+    "question": "What does the order 'Haul' mean?",
+    "options": [
+      "Pull a rope in by hand",
+      "Let a rope go out",
+      "Secure a rope",
+      "Take a rest"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Knots",
+    "question": "Which knot makes a temporary running eye (noose)?",
+    "options": [
+      "Bowline on the bight",
+      "Running bowline",
+      "Constrictor knot",
+      "Hunter's bend"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Knots",
+    "question": "Which knot gives two fixed loops in the middle of a rope?",
+    "options": [
+      "Bowline on the bight",
+      "Running bowline",
+      "Double sheet bend",
+      "Marling hitch"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Knots",
+    "question": "Which is the most secure binding knot, used to hold a thimble before splicing?",
+    "options": [
+      "Clove hitch",
+      "Constrictor knot",
+      "Timber hitch",
+      "Reef knot"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Knots",
+    "question": "The lorry driver's (waggoner's) hitch is used to...",
+    "options": [
+      "Join two ropes",
+      "Gain purchase to haul a line taut",
+      "Stop a rope fraying",
+      "Weight a heaving line"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Knots",
+    "question": "Hunter's bend is made from...",
+    "options": [
+      "Two interlocking overhand knots",
+      "A round turn and two half hitches",
+      "Two bowlines",
+      "A crown and a wall"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 3,
+    "topic": "Knots",
+    "question": "What should you NEVER do when making a monkey's fist for a heaving line?",
+    "options": [
+      "Make it too neat",
+      "Add extra weight inside it",
+      "Use braided line",
+      "Tie it at the end"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Knots",
+    "question": "The marling hitch is used for...",
+    "options": [
+      "Lashing long bundles such as awnings",
+      "Joining two hawsers",
+      "Securing to an anchor",
+      "Making an eye"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rope & cordage",
+    "question": "Which man-made fibre rope is very stretchy and does NOT float?",
+    "options": [
+      "Polypropylene",
+      "Polyethylene",
+      "Polyamide (nylon)",
+      "HMPE (Dyneema)"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 2,
+    "topic": "Rope & cordage",
+    "question": "Which man-made fibre rope is, size for size, about as strong as wire rope?",
+    "options": [
+      "Polypropylene",
+      "HMPE (Dyneema)",
+      "Polyester",
+      "Polyethylene"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Rope & cordage",
+    "question": "Which man-made fibre is strong, low-stretch and good for static loads like standing rigging?",
+    "options": [
+      "Polyester",
+      "Polyamide",
+      "Polyethylene",
+      "Sisal"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rope & cordage",
+    "question": "A mooring rope gets lightly contaminated with diesel. What should you do?",
+    "options": [
+      "Throw it away",
+      "Cut out the dirty section",
+      "Wash it with mild soapy water and rinse with fresh water",
+      "Leave it to wear off"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 2,
+    "topic": "Splicing",
+    "question": "Why do we splice ropes rather than just tie knots?",
+    "options": [
+      "It looks smarter",
+      "A splice is stronger and permanent",
+      "It's quicker",
+      "It uses less rope"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Splicing",
+    "question": "How many full tucks should you make when splicing man-made fibre rope?",
+    "options": [
+      "Two",
+      "Three",
+      "Five",
+      "Eight"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 2,
+    "topic": "Splicing",
+    "question": "What tool is used to open up the lay of a fibre rope when splicing?",
+    "options": [
+      "Fid",
+      "Sail hook",
+      "Serving mallet",
+      "Pricker"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Splicing",
+    "question": "Which splice joins two ropes that don't need to pass through a block?",
+    "options": [
+      "Back splice",
+      "Eye splice",
+      "Short splice",
+      "Long splice"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 2,
+    "topic": "Splicing",
+    "question": "About how much does a splice reduce a rope's strength?",
+    "options": [
+      "10%",
+      "25%",
+      "50%",
+      "75%"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Whipping",
+    "question": "West Country, Common and Sailmaker's are all types of...",
+    "options": [
+      "Splice",
+      "Whipping",
+      "Bend",
+      "Block"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Whipping",
+    "question": "Which whipping is the most secure but can only be used on hawser-laid rope?",
+    "options": [
+      "Common",
+      "West Country",
+      "Sailmaker's"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 2,
+    "topic": "Whipping",
+    "question": "How is a West Country whipping finished?",
+    "options": [
+      "With a reef knot",
+      "With a clove hitch",
+      "By tucking under the turns",
+      "With a bowline"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Blocks & tackles",
+    "question": "Ignoring friction, the mechanical advantage of a tackle equals...",
+    "options": [
+      "The number of blocks",
+      "The number of parts of the fall at the moving block",
+      "The number of sheaves",
+      "The rope size"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Blocks & tackles",
+    "question": "When estimating friction in a tackle, allow...",
+    "options": [
+      "One-tenth of the load per sheave",
+      "Half the load",
+      "One-tenth of the load per block",
+      "Nothing"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Blocks & tackles",
+    "question": "About how much can an average person comfortably pull?",
+    "options": [
+      "10 kg",
+      "25 kg",
+      "50 kg",
+      "100 kg"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Blocks & tackles",
+    "question": "How should you check a block is safe for lifting?",
+    "options": [
+      "Trust your experience",
+      "Visually inspect it and check it is in date for testing",
+      "Pull hard on it",
+      "Ask a friend"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Shackles & hooks",
+    "question": "Which shackle has curved sides?",
+    "options": [
+      "Straight (D) shackle",
+      "Bow shackle",
+      "Screw shackle",
+      "Pin and pellet shackle"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Shackles & hooks",
+    "question": "What is the gap between the lugs of a shackle called?",
+    "options": [
+      "Crown",
+      "Jaw",
+      "Clear",
+      "Swallow"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Shackles & hooks",
+    "question": "How do you stop a load jumping off an open hook?",
+    "options": [
+      "Hold onto it",
+      "Put a mousing on the hook",
+      "Keep the weight on it",
+      "Tie the load to the block"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Shackles & hooks",
+    "question": "Compared with a shackle of the same size, a hook is...",
+    "options": [
+      "Much weaker",
+      "Much stronger",
+      "About the same",
+      "Only used on chain"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Shackles & hooks",
+    "question": "Which type of shackle is commonly used on anchor cables?",
+    "options": [
+      "Screw shackle",
+      "Bow shackle",
+      "Pin and pellet shackle",
+      "Snap shackle"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "Which hitch is used to start a square or diagonal lashing?",
+    "options": [
+      "Clove hitch",
+      "Round turn and two half hitches",
+      "Timber hitch",
+      "Rolling hitch"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "A square lashing is used when spars cross...",
+    "options": [
+      "At right angles",
+      "At an acute angle",
+      "Side by side",
+      "End to end"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "How many spars make up a gyn?",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "Which rigging needs NO side guys?",
+    "options": [
+      "Standing derrick",
+      "Sheers",
+      "Swinging derrick",
+      "Mast"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Canvas work",
+    "question": "Which way should you push a sewing needle?",
+    "options": [
+      "Towards you",
+      "Away from you",
+      "Sideways",
+      "Either way"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Canvas work",
+    "question": "What is a sail hook used for?",
+    "options": [
+      "Hanging sails",
+      "Holding the canvas while sewing",
+      "Cutting canvas",
+      "Making holes"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Canvas work",
+    "question": "How do you tell a roping palm from a seaming palm?",
+    "options": [
+      "It is bigger",
+      "It has a thumb guard",
+      "It has no metal cup",
+      "It is made of canvas"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Seamanship orders",
+    "question": "The order to bring two ropes together and handle them as one is...",
+    "options": [
+      "Marry",
+      "Snub",
+      "Haul taut",
+      "Roundly"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Seamanship orders",
+    "question": "What does 'handsomely' mean?",
+    "options": [
+      "Smartly and quickly",
+      "Slowly and with care",
+      "All together",
+      "Stop"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 2,
+    "topic": "Seamanship orders",
+    "question": "What does 'roundly' mean?",
+    "options": [
+      "Slowly and with care",
+      "In a circle",
+      "Smartly and rapidly",
+      "Stop at once"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 3,
+    "topic": "Knots",
+    "question": "Which knot leaves the three strands pointing back along the rope?",
+    "options": [
+      "Wall knot",
+      "Crown knot",
+      "Turk's head",
+      "Constrictor"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Knots",
+    "question": "A wall knot is basically...",
+    "options": [
+      "A crown knot turned upside down",
+      "Two half hitches",
+      "A bowline with an extra tuck",
+      "A whipping"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 3,
+    "topic": "Knots",
+    "question": "In a wall and crown, which is made first?",
+    "options": [
+      "The crown",
+      "The wall",
+      "They are made together",
+      "It doesn't matter"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Knots",
+    "question": "What is the crown and wall used for?",
+    "options": [
+      "Finishing the ends of seizings",
+      "Joining two ropes",
+      "Making an eye",
+      "Weighting a heaving line"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 3,
+    "topic": "Knots",
+    "question": "Which knot is used to begin a back splice?",
+    "options": [
+      "Wall knot",
+      "Crown knot",
+      "Figure of eight",
+      "Turk's head"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Knots",
+    "question": "The Turk's head is mainly a...",
+    "options": [
+      "Stopper knot",
+      "Decorative knot",
+      "Bend",
+      "Lifting hitch"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Splicing",
+    "question": "When must you NOT use a back splice?",
+    "options": [
+      "On natural fibre rope",
+      "When the rope has to pass through a block",
+      "On a heaving line",
+      "On three-strand rope"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Splicing",
+    "question": "A hard eye splice is made round a...",
+    "options": [
+      "Bollard",
+      "Thimble",
+      "Spar",
+      "Cleat"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Seamanship orders",
+    "question": "What does 'veer' mean?",
+    "options": [
+      "Pay out a rope under the control of a capstan or winch",
+      "Bring a rope back along the deck",
+      "Handle two ropes as one",
+      "Stop heaving"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 3,
+    "topic": "Seamanship orders",
+    "question": "Allowing a rope to ease out by its own weight or strain round a bollard is called...",
+    "options": [
+      "Veer",
+      "Surge",
+      "Heave",
+      "Roundly"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Seamanship orders",
+    "question": "What does 'snub' mean?",
+    "options": [
+      "Suddenly restrain a rope",
+      "Ease a rope out slowly",
+      "Take a rope to the capstan",
+      "Coil a rope"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 3,
+    "topic": "Seamanship orders",
+    "question": "'Check away' means...",
+    "options": [
+      "Let the rope run freely",
+      "Ease out steadily by hand under control",
+      "Inspect the rope",
+      "Stop hauling"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Seamanship orders",
+    "question": "The order to take a rope to the capstan and put turns round the drum is...",
+    "options": [
+      "Bring to",
+      "Light to",
+      "Back up",
+      "Belay"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 3,
+    "topic": "Seamanship orders",
+    "question": "Which order is used for safety, so everyone stops immediately and awaits instructions?",
+    "options": [
+      "Avast",
+      "STOP",
+      "Belay",
+      "High enough"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Rigging",
+    "question": "What stops the legs of sheers or a gyn moving apart?",
+    "options": [
+      "Martingale",
+      "Topping lift",
+      "Splay tackle",
+      "Back guy"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 3,
+    "topic": "Rigging",
+    "question": "What is the centre leg of a gyn called?",
+    "options": [
+      "The cheek",
+      "The prypole",
+      "The crutch",
+      "The heel"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Rigging",
+    "question": "The point where sheer legs cross is called the...",
+    "options": [
+      "Crutch",
+      "Crown",
+      "Head",
+      "Swallow"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 3,
+    "topic": "Rigging",
+    "question": "Which can only be used for a straight lift?",
+    "options": [
+      "Swinging derrick",
+      "Gyn",
+      "Standing derrick with a topping lift",
+      "Crane"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Rigging",
+    "question": "What is the strop joining the boom to the upright of a swinging derrick called?",
+    "options": [
+      "Snotter",
+      "Martingale",
+      "Frapping",
+      "Becket"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 3,
+    "topic": "Rigging",
+    "question": "Which is NOT an essential part of the brief when taking charge of a rigging evolution?",
+    "options": [
+      "Inspecting all the equipment",
+      "Telling everyone your qualifications",
+      "Making sure everyone knows their job",
+      "Giving a clear safety brief"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Blocks & tackles",
+    "question": "In a luff upon luff, the overall mechanical advantage is found by...",
+    "options": [
+      "Adding the two MAs",
+      "Multiplying the two MAs",
+      "Halving the total",
+      "Counting the blocks"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Blocks & tackles",
+    "question": "Why aren't tackles with more than three sheaves per block used?",
+    "options": [
+      "Too expensive",
+      "Too cumbersome and friction cancels the gain",
+      "Not allowed at sea",
+      "Too weak"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Blocks & tackles",
+    "question": "If a tackle has six sheaves and lifts 1 tonne, what is the friction allowance?",
+    "options": [
+      "0.1 tonne",
+      "0.3 tonne",
+      "0.6 tonne",
+      "6 tonnes"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 3,
+    "topic": "Parts of a ship",
+    "question": "As a ship is loaded with fuel and stores, which of these increases?",
+    "options": [
+      "Beam",
+      "Freeboard",
+      "Draught",
+      "Keel"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 3,
+    "topic": "Parts of a ship",
+    "question": "In a modern warship, how are the decks numbered?",
+    "options": [
+      "Upwards from the keel",
+      "Downwards from the fo'c'sle deck as 1 deck",
+      "By letters",
+      "From aft to forward"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Shackles & hooks",
+    "question": "Which tool should you use to tighten a large screw shackle pin?",
+    "options": [
+      "Marline spike",
+      "Seaman's knife",
+      "Wooden fid",
+      "Hammer"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 3,
+    "topic": "Rope & cordage",
+    "question": "HMPE rope is often known by which trade name?",
+    "options": [
+      "Nylon",
+      "Terylene",
+      "Dyneema",
+      "Courline"
+    ],
+    "answer": 2
+  },
+  {
+    "level": 3,
+    "topic": "Rope & cordage",
+    "question": "What colour marker yarn identifies polyester rope?",
+    "options": [
+      "Green",
+      "Blue",
+      "Orange",
+      "Red"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "When belaying a rope, about how many complete turns should be enough?",
+    "options": [
+      "Four",
+      "Two",
+      "Eight",
+      "Twelve"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "When might you need more turns than usual when belaying?",
+    "options": [
+      "When the rope or fitting is wet, slippery or worn",
+      "When the rope is new and dry",
+      "When belaying to a staghorn instead of a cleat",
+      "Never: it is always the same"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "Cleats are NOT suitable for belaying which kind of rope?",
+    "options": [
+      "Wire rope",
+      "Natural fibre rope",
+      "Man-made fibre rope",
+      "Small line"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "Belaying to a staghorn: after the first turn round the barrel, you take...",
+    "options": [
+      "Figure-of-eight turns round the horns",
+      "Round turns round one horn",
+      "A clove hitch over one horn",
+      "Two half hitches round the barrel"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "Why is a rope belayed to a cleat or staghorn rather than made fast with a bend or hitch?",
+    "options": [
+      "So it can be cast off while it is still under strain",
+      "Because it is quicker to tie",
+      "Because bends and hitches damage rope",
+      "So that it can never slip"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Mooring lines",
+    "question": "What is \"dipping the eye\"?",
+    "options": [
+      "Passing a second eye up through the first before putting it over the bollard",
+      "Soaking the eye of a mooring line to soften it",
+      "Lowering an eye over the side to a boat",
+      "Putting the second eye on the bollard underneath the first"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Mooring lines",
+    "question": "Why do you dip the eye when two lines go on the same bollard?",
+    "options": [
+      "So either can be taken off without disturbing the other",
+      "So the lines do not chafe each other",
+      "To make the eyes grip the bollard harder",
+      "So the bollard takes less strain"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "When coiling a rope down for running, where do you start?",
+    "options": [
+      "Close to where the standing part is made fast",
+      "At the bare end",
+      "In the middle of the rope",
+      "At whichever end is nearest"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "After coiling a rope down for running, why do you turn the coil over?",
+    "options": [
+      "So the running part is on top and runs out freely",
+      "To hide the end",
+      "To stop it unlaying",
+      "So it dries out"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "Which ropes are always faked rather than coiled?",
+    "options": [
+      "Class II ropes",
+      "Class I ropes",
+      "Natural fibre ropes",
+      "Heaving lines"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "When faking down a rope, each bight at the end of a fake is laid...",
+    "options": [
+      "Under the one before it",
+      "On top of the one before it",
+      "Outside the one before it",
+      "Across the middle of the fakes"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "What is cheesing a rope used for?",
+    "options": [
+      "A neat stow for a short end of rope",
+      "Stowing a hawser ready to run out fast",
+      "Getting a heaving line ready to throw",
+      "Making up a rope to go through a block"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Safety",
+    "question": "Why must you never stand in a coil or a bight of rope?",
+    "options": [
+      "It can tighten round you if the rope runs or takes the strain",
+      "It damages the rope",
+      "It makes the coil untidy",
+      "You might trip over the end"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "Coiling a small line in your right hand, which way should your thumb point?",
+    "options": [
+      "Towards the end of the rope",
+      "Towards the bight",
+      "Straight up",
+      "It does not matter"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "To open a new coil of rope under 48 mm, you pull out...",
+    "options": [
+      "The inner end, from the centre of the coil",
+      "The outer end, from the outside",
+      "Both ends at once",
+      "Whichever end you can reach"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "About how long is a heaving line?",
+    "options": [
+      "30 metres",
+      "10 metres",
+      "60 metres",
+      "100 metres"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "What size of line makes a good heaving line?",
+    "options": [
+      "8 mm",
+      "4 mm",
+      "16 mm",
+      "24 mm"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "What weights the end of a heaving line?",
+    "options": [
+      "A monkey's fist, small sandbag or heaving line knot",
+      "A shackle",
+      "A lead weight tied to the end",
+      "Nothing: it is thrown unweighted"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "How much of the coil of a heaving line do you take in your throwing hand?",
+    "options": [
+      "About one third",
+      "About half",
+      "All of it",
+      "About two thirds"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "Before it is thrown, a heaving line should be...",
+    "options": [
+      "Wetted",
+      "Dried out",
+      "Greased",
+      "Laid out straight on deck"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Safety",
+    "question": "Why must you never secure the standing end of a heaving line to your wrist?",
+    "options": [
+      "You could be dragged into danger, for example by the turning propellers",
+      "It would stop the line running out",
+      "It makes the throw too short",
+      "It would wet your sleeve"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "When should a heaving line be bent to the eye of the hawser?",
+    "options": [
+      "Only after the heaving line has been caught",
+      "Before you throw it",
+      "While it is in the air",
+      "It is never bent to the hawser"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "What is the most common cause of a bad heaving line throw?",
+    "options": [
+      "The coil not being clear for running",
+      "Throwing too hard",
+      "Using a wet line",
+      "Throwing with a straight arm"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Ropework",
+    "question": "Which knot is used to bend a heaving line to the eye of a hawser?",
+    "options": [
+      "Bowline",
+      "Clove hitch",
+      "Reef knot",
+      "Sheet bend"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "When must a snatch block NEVER be used?",
+    "options": [
+      "When the safety of life depends on it",
+      "As a lead block",
+      "With fibre rope",
+      "When a bight has to be put in"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "Which type of block has a tally plate?",
+    "options": [
+      "Internal-bound (IB)",
+      "SRBF",
+      "Built-up metal",
+      "Snatch"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "SRBF blocks must never be used with...",
+    "options": [
+      "Wire rope",
+      "Natural fibre rope",
+      "Man-made fibre rope",
+      "A tackle"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "How is the size of a wooden block measured?",
+    "options": [
+      "From crown to tail, round the shell, in millimetres",
+      "Across the sheave",
+      "By the weight it will lift",
+      "By the size of its pin"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "A double and a single block rove with 16-20 mm rope is called a...",
+    "options": [
+      "Jigger",
+      "Luff",
+      "Handy billy",
+      "Gun tackle"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "A tackle made of two double blocks is called a...",
+    "options": [
+      "Two-fold purchase",
+      "Luff",
+      "Double whip",
+      "Three-fold purchase"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "Two single blocks used for hoisting are called a...",
+    "options": [
+      "Double whip",
+      "Gun tackle",
+      "Runner",
+      "Single whip"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "A rope rove through a single moving block is called a...",
+    "options": [
+      "Runner",
+      "Single whip",
+      "Double whip",
+      "Gun tackle"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 1,
+    "topic": "Blocks & tackles",
+    "question": "When rigging a tackle to advantage, which block should have more sheaves?",
+    "options": [
+      "The moving block",
+      "The standing block",
+      "Neither: they must be the same",
+      "It makes no difference"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "For a square lashing, which spar goes underneath?",
+    "options": [
+      "The smaller spar",
+      "The larger spar",
+      "Either spar",
+      "The longer spar"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "To avoid riding turns in a square lashing, the turns on the larger spar lie...",
+    "options": [
+      "Outside the turns already put on",
+      "Inside the turns already put on",
+      "On top of the earlier turns",
+      "Anywhere, as long as they are tight"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "Where do the frapping turns go on a square or diagonal lashing?",
+    "options": [
+      "Round the turns, between the spars",
+      "Round the larger spar only",
+      "Round both spars, outside the turns",
+      "Round the smaller spar only"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "How is a square lashing finished?",
+    "options": [
+      "With a clove hitch",
+      "With a reef knot",
+      "With a timber hitch",
+      "With two half hitches"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "A diagonal lashing is used when spars cross...",
+    "options": [
+      "At an acute angle",
+      "At right angles",
+      "In line with each other",
+      "Side by side"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "How many round turns are usually taken in a sheer legs head lashing?",
+    "options": [
+      "14 or more",
+      "Four",
+      "Eight",
+      "Thirty"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "How many frapping turns are put on a sheer legs head lashing?",
+    "options": [
+      "Four or five",
+      "One",
+      "Two or three",
+      "Ten"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "A sheer legs head lashing is finished with a clove hitch round...",
+    "options": [
+      "The other leg from the one it was started on",
+      "The same leg it was started on",
+      "Both legs",
+      "The crutch"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "When laying out the legs for a gyn head lashing, about how far apart are they?",
+    "options": [
+      "50 mm",
+      "5 mm",
+      "500 mm",
+      "Touching"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "The two outside legs of a gyn are called the...",
+    "options": [
+      "Cheeks",
+      "Prypoles",
+      "Sheers",
+      "Heels"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "When the legs of a gyn are laid out for the head lashing, the centre leg...",
+    "options": [
+      "Has its heel pointing the opposite way to the others",
+      "Is laid on top of the others",
+      "Is longer than the others",
+      "Is left out until later"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Ropework",
+    "question": "To make a rope grommet, how long a piece of rope do you cut?",
+    "options": [
+      "3½ times the circumference of the grommet",
+      "Twice the circumference",
+      "The same as the circumference",
+      "Ten times the circumference"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Ropework",
+    "question": "How many rope grommets can be made from one piece of three-strand rope?",
+    "options": [
+      "Three: one from each strand",
+      "One",
+      "Two",
+      "Six"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Ropework",
+    "question": "A rope grommet is finished off as for a...",
+    "options": [
+      "Long splice",
+      "Short splice",
+      "Back splice",
+      "Eye splice"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Whipping",
+    "question": "In the second version of the common whipping, the last few turns are...",
+    "options": [
+      "Taken loosely over a finger, then the end is passed back through them",
+      "Taken over the rope's end with a bight",
+      "Finished with a reef knot",
+      "Seized with a constrictor knot"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Whipping",
+    "question": "Which version of the common whipping can be put on the bight of a rope?",
+    "options": [
+      "Version 2 (the last turns taken loosely over a finger)",
+      "Version 1 (the bight over the rope's end)",
+      "Neither",
+      "Only a West Country whipping"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "The overhead rigging for sheers is either a topping lift and martingale, or...",
+    "options": [
+      "A back guy and fore guy",
+      "Two side guys",
+      "Heel tackles",
+      "A splay tackle"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "A topping lift on sheers should make, as nearly as possible, what angle with them when loaded?",
+    "options": [
+      "A right angle",
+      "A very small angle",
+      "45 degrees",
+      "It does not matter"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "With a back guy rigged, sheers or a derrick should not normally be canted more than...",
+    "options": [
+      "20 degrees from the vertical",
+      "5 degrees",
+      "45 degrees",
+      "60 degrees"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "Where are sheers particularly useful?",
+    "options": [
+      "Where the load does not need to be slewed, e.g. from a boat to a ship's deck",
+      "Where the load must be swung round a long way",
+      "Inside a building",
+      "Anywhere a gyn cannot stand"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "Which of these needs no rigging to hold it up?",
+    "options": [
+      "A gyn",
+      "Sheers",
+      "A standing derrick",
+      "A swinging derrick"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "The head of a standing derrick is supported by...",
+    "options": [
+      "A topping lift, or a back guy if there is nowhere to attach a topping lift",
+      "Heel tackles",
+      "Its shoe",
+      "A splay tackle"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "What gives a standing derrick sideways support?",
+    "options": [
+      "Side guys",
+      "The topping lift",
+      "The heel tackles",
+      "The purchase"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "When must a standing derrick NOT be slewed?",
+    "options": [
+      "When the load is heavy or a back guy is fitted",
+      "When a topping lift is fitted above the heel",
+      "When the load is light",
+      "Never: it can always be slewed"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "What is put under the heels of sheer legs or a derrick?",
+    "options": [
+      "Shoes",
+      "Strops",
+      "Fenders",
+      "Chocks"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 2,
+    "topic": "Rigging",
+    "question": "What holds the heels of sheer legs in place?",
+    "options": [
+      "Heel tackles",
+      "The topping lift",
+      "The martingale",
+      "The purchase"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 3,
+    "topic": "Rope & cordage",
+    "question": "Which MMFC is generally used for life-saving equipment, because it is light, floats and is not affected by UV or weather?",
+    "options": [
+      "Polypropylene",
+      "Polyethylene",
+      "Polyamide (nylon)",
+      "Polyester"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Canvas work",
+    "question": "When sewing canvas by hand, roughly how many stitches should there be per 2.5 cm?",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "7"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Rope & cordage",
+    "question": "Which is the strongest of the NFC ropes?",
+    "options": [
+      "Manila",
+      "Coir",
+      "Hemp",
+      "Sisal"
+    ],
+    "answer": 0
+  },
+  {
+    "level": 3,
+    "topic": "Whipping",
+    "question": "Which other whipping is there to go with the common, West Country and sailmaker's whippings?",
+    "options": [
+      "Hand and needle",
+      "Palm and needle",
+      "Hand and sewing",
+      "Palm and sewing"
+    ],
+    "answer": 1
+  },
+  {
+    "level": 3,
+    "topic": "Knots",
+    "question": "Which decorative knot is typically used for woggles and can be tied round cylindrical objects?",
+    "options": [
+      "Sennits",
+      "Wall and crown knot",
+      "Turk's head knot",
+      "Cockscombing"
+    ],
+    "answer": 2
+  }
+]
